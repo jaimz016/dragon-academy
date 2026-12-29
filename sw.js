@@ -1,11 +1,11 @@
-const CACHE = 'dragon-academy-v6';
+const CACHE = 'dragon-academy-v7';
 const FILES = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './dragon.svg', './dragon-192.png', './dragon-512.png', './companions.jpg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
   self.skipWaiting();
 });
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('dragon-academy-') && key !== CACHE).map(key => caches.delete(key)))));
   self.clients.claim();
 });
 self.addEventListener('fetch', event => {
