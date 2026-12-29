@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172f49">
+  <meta name="theme-color" content="#17364d">
   <meta name="description" content="A friendly bilingual dragon adventure for reading, thinking, puzzles and communication practice.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="dragon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <title>Dragon Academy V6 – Kian &amp; Tavi</title>
+  <title>Dragon Academy V7 – Kian &amp; Tavi</title>
 </head>
 <body>
   <a class="skip-link" href="#paths">Skip to learning choices</a>
@@ -136,6 +136,20 @@
           </form>
         </details>
         <p class="feedback" id="feedback" role="status" aria-live="polite" data-i18n="pickOrType">You can take your time.</p>
+        <section id="correctionPanel" class="correction-panel hidden" aria-live="polite" aria-atomic="true">
+          <div class="correction-mascot" aria-hidden="true">🐉</div>
+          <div class="correction-content">
+            <strong id="correctionTitle">Let's think together!</strong>
+            <p id="correctionMessage">Would you like to try again, or should Tavi show you?</p>
+            <div class="correction-actions" id="correctionActions">
+              <button type="button" id="retryAnswerBtn" class="correction-retry">↻ Try again</button>
+              <button type="button" id="showAnswerBtn" class="correction-show">👀 Show me</button>
+            </div>
+            <div id="correctionRevealTools" class="correction-reveal-tools hidden">
+              <button type="button" id="hearCorrectionBtn" class="correction-listen">🔊 Hear the answer</button>
+            </div>
+          </div>
+        </section>
         <div class="play-actions"><button class="button primary hidden" id="nextPuzzleBtn" type="button" data-i18n="nextPuzzle">Next game →</button><button class="button secondary break-action" id="quitPuzzleBtn" type="button" data-i18n="pauseBtn">🌿 Take a break</button></div>
         <section id="completionReview" class="completion-review hidden" aria-live="polite">
           <div class="finish-celebration" aria-hidden="true">🎉⭐🐉</div>

@@ -1,8 +1,8 @@
-# Dragon Academy — Kian & Tavi (V6)
+# Dragon Academy — Kian & Tavi (V7)
 
 A small, bilingual English/Filipino learning adventure for a child who benefits from clear visual choices, repeatable practice, audio prompts, and short activities. It is a home-practice companion, not a diagnostic tool or a replacement for the child's SPED teacher.
 
-## What's in V6
+## What's in V7
 
 - A guided learning trail with short, three-question activities.
 - New reading practice: letter sounds, first letters, vowels, Filipino syllables, blending simple English sounds, ending sounds, rhyming, word meanings, sight words, sentences, and short-story comprehension.
@@ -16,6 +16,9 @@ A small, bilingual English/Filipino learning adventure for a child who benefits 
 - Tap answers, optional typing, and no required speaking or microphone.
 - In-page video player for selected videos; video streaming still requires Wi-Fi and publishers may restrict embedding.
 - Offline caching for the website and activities after it has been opened online once on the device.
+- Gentle correction flow: after an incorrect choice, the learner can try again or ask Tavi to show the answer; a clue appears after another incorrect attempt.
+- A visible 'Hear the answer' control after an answer is revealed.
+- Revealed answers are counted as supported practice and cannot be recorded as an independent session for progression.
 
 ## Voice notes
 
@@ -45,7 +48,7 @@ You can open `index.html` directly for a quick test. For the service worker and 
 4. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
 5. Open the published URL once while online on each device to cache the site.
 
-When updating from an older version, replace the old project files with all files from this folder. The service-worker cache name has been changed to `dragon-academy-v6` so browsers can fetch the new files.
+When updating from an older version, replace the old project files with all files from this folder. The service-worker cache name has been changed to `dragon-academy-v7` so browsers can fetch the new files.
 
 ## Suggested next steps with the SPED teacher
 
@@ -54,3 +57,12 @@ When updating from an older version, replace the old project files with all file
 3. Agree on the number range he can work with comfortably (for example 1–5, 1–10, or higher).
 4. Ask which communication choices are useful in daily routines, then tailor the communication cards to his real needs.
 5. Keep sessions short and stop when he is tired or frustrated. Praise effort, not speed.
+
+
+## V7: gentle answer correction
+
+When a learner chooses an incorrect answer, the page does not immediately reveal the correct choice or use a harsh red error mark. Tavi offers two clear options: **Try again** or **Show me**. After a further attempt, a short activity-specific hint appears. If the learner chooses **Show me**, the correct option is highlighted and a short explanation is shown before continuing.
+
+Answers revealed by Tavi are recorded as supported practice, not as independent completion, so the learning path does not unlock a harder step based on an answer that was shown. A grown-up still records the overall support level at the end of the activity.
+
+The visual refinements use a softer sky-and-parchment background, consistent green/gold feedback colors, larger touch targets, calmer feedback cards, and reduced-motion support.

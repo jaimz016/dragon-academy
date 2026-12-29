@@ -335,3 +335,110 @@ footer{color:#71817e}
   .voice-toggle{font-size:11px;align-items:flex-start}
   .voice-note{font-size:10px}
 }
+
+
+/* V7: gentle correction choices, calmer reading focus and clear touch targets. */
+body{
+  background-color:#f6f8f2;
+  background-image:
+    radial-gradient(ellipse at 8% 8%,rgba(189,226,237,.38) 0,rgba(189,226,237,0) 27%),
+    radial-gradient(ellipse at 94% 28%,rgba(255,225,168,.24) 0,rgba(255,225,168,0) 25%),
+    linear-gradient(180deg,#f5f9f7 0%,#fbf8ef 54%,#f3f8f4 100%);
+}
+.play-card{
+  background:linear-gradient(180deg,#fffefa 0%,#fff 100%);
+  border-color:#d9e8df;
+  box-shadow:0 7px 0 #e5e8d8,0 13px 28px rgba(36,68,65,.08);
+}
+.question-text{max-width:620px}
+.answer-grid{gap:13px}
+.answer-option{
+  min-height:126px;
+  border-color:#dce6df;
+  background:#fffefa;
+  box-shadow:0 4px 0 #e6e8df;
+  transition:transform .12s ease,border-color .12s ease,background .12s ease;
+}
+.answer-option:hover:not(:disabled){transform:translateY(-2px);border-color:#76c4b1;background:#f0faf4}
+.answer-option:active:not(:disabled){transform:translateY(1px)}
+.answer-option.correct-choice{border-color:#49a98b;background:#e5f7ec;box-shadow:0 4px 0 #c4e5d0;opacity:1}
+.feedback{
+  display:table;
+  min-height:0;
+  max-width:100%;
+  margin:15px auto 11px;
+  padding:7px 13px;
+  border-radius:14px;
+  background:#f2f6f3;
+  color:#4f6870;
+}
+.correct-feedback{background:#e8f7ee;color:#176d55}
+.gentle-feedback{background:#fff6df;color:#7b5a20}
+.assisted-feedback{background:#edf4ff;color:#365c83}
+.correction-panel{
+  display:grid;
+  grid-template-columns:58px minmax(0,1fr);
+  align-items:center;
+  gap:13px;
+  width:min(100%,650px);
+  margin:14px auto 17px;
+  padding:15px 16px;
+  text-align:left;
+  border:2px solid #efd99a;
+  border-radius:20px;
+  background:linear-gradient(112deg,#fff8e4 0%,#f4faed 100%);
+  box-shadow:0 5px 0 #e8ddbf;
+  animation:correction-arrive .18s ease-out;
+}
+.correction-mascot{
+  display:grid;
+  place-items:center;
+  width:56px;
+  height:56px;
+  border-radius:18px;
+  background:#fff;
+  border:2px solid #f2e2b9;
+  box-shadow:0 3px 0 #e8e0ce;
+  font-size:34px;
+}
+.correction-content{min-width:0}
+.correction-content>strong{display:block;color:#365364;font-size:17px;line-height:1.25;margin-bottom:4px}
+.correction-content>p{font-size:14px;line-height:1.45;color:#5c6e68;margin:0}
+.correction-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.correction-actions button{
+  min-height:50px;
+  min-width:145px;
+  border:2px solid transparent;
+  border-radius:14px;
+  padding:10px 15px;
+  font-size:14px;
+  font-weight:1000;
+  cursor:pointer;
+}
+.correction-retry{background:#dff2e8;color:#215b49;border-color:#b8dfca!important;box-shadow:0 3px 0 #c3e2d0}
+.correction-show{background:#ffe8ae;color:#624719;border-color:#efd18a!important;box-shadow:0 3px 0 #e7d09e}
+.correction-actions button:hover{filter:brightness(1.025);transform:translateY(-1px)}
+.correction-actions button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.correction-panel.answer-revealed{border-color:#b9dfc7;background:linear-gradient(112deg,#edf9ef 0%,#eff7ff 100%);box-shadow:0 5px 0 #d3e6d7}
+.correction-panel.answer-revealed .correction-mascot{border-color:#c5e4d0;background:#fff}
+.support-choice:disabled{opacity:.48;cursor:not-allowed;filter:grayscale(.2);transform:none;border-style:dashed}
+@keyframes correction-arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px){
+  .answer-grid{gap:8px}
+  .answer-option{min-height:108px;box-shadow:0 3px 0 #e6e8df}
+  .correction-panel{grid-template-columns:45px minmax(0,1fr);gap:9px;padding:12px;border-radius:16px}
+  .correction-mascot{width:44px;height:44px;border-radius:14px;font-size:27px}
+  .correction-content>strong{font-size:15px}
+  .correction-content>p{font-size:13px}
+  .correction-actions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+  .correction-actions button{width:100%;min-height:50px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.correction-panel{animation:none}}
+
+.correction-reveal-tools{margin-top:10px}
+.correction-listen{
+  min-height:44px;padding:8px 12px;border:1px solid #c8dbe8;border-radius:12px;
+  background:#fff;color:#315b70;font-size:13px;font-weight:900;cursor:pointer
+}
+.correction-listen:hover{background:#f1f8fc}
+@media(max-width:620px){.correction-listen{width:100%;min-height:46px}}

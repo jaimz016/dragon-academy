@@ -292,6 +292,7 @@ let currentQuestion = 0;
 let currentCorrect = 0;
 let currentFirstTryCorrect = 0;
 let currentQuestionAttempts = 0;
+let currentAssistedAnswers = 0;
 let answered = false;
 let installPrompt = null;
 
@@ -517,6 +518,7 @@ function startActivity(id) {
   currentQuestion = 0;
   currentCorrect = 0;
   currentFirstTryCorrect = 0;
+  currentAssistedAnswers = 0;
   $('completionReview').classList.add('hidden');
   $('reviewSaved').classList.add('hidden');
   $('quitPuzzleBtn').classList.remove('hidden');
@@ -536,6 +538,10 @@ function renderQuestion() {
   currentQuestionAttempts = 0;
   $('completionReview').classList.add('hidden');
   $('reviewSaved').classList.add('hidden');
+  $('correctionPanel').classList.add('hidden');
+  $('correctionPanel').classList.remove('answer-revealed');
+  $('correctionActions').classList.remove('hidden');
+  $('correctionRevealTools').classList.add('hidden');
   $('roundLabel').textContent = t('puzzleCount').replace('{n}', currentQuestion + 1).replace('{total}', currentQuestions.length);
   $('roundProgress').style.width = `${((currentQuestion) / currentQuestions.length) * 100}%`;
   $('questionText').textContent = langValue(question.prompt);
@@ -572,28 +578,210 @@ function normalize(value) {
   return String(value).trim().toLocaleLowerCase().replace(/[.!?,]/g, '').replace(/\s+/g, ' ');
 }
 
+function localizedCorrectionCopy() {
+  return language === 'en' ? {
+    title: 'Good thinking! 💛',
+    first: 'That choice does not match yet. Would you like to try again, or should Tavi show you?',
+    retryTitle: 'Let’s look one more time!',
+    retry: 'You can try as many times as you like. Take your time.',
+    show: 'Tavi can show me',
+    tryAgain: '↻ Try again',
+    showButton: '👀 Show me',
+    shownTitle: 'Let’s learn it together! ⭐',
+    shownPrefix: 'The answer is:',
+    next: 'Next question →',
+    hint: 'Here is a little clue: '
+  } : {
+    title: 'Magandang pag-iisip! 💛',
+    first: 'Hindi pa tugma ang napili. Gusto mo bang sumubok ulit, o ipakita ni Tavi ang sagot?',
+    retryTitle: 'Tingnan natin ulit!',
+    retry: 'Puwede kang sumubok nang maraming beses. Dahan-dahan lang.',
+    show: 'Ipakita ni Tavi',
+    tryAgain: '↻ Subukan ulit',
+    showButton: '👀 Ipakita sa akin',
+    shownTitle: 'Sabay nating alamin! ⭐',
+    shownPrefix: 'Ang tamang sagot ay:',
+    next: 'Susunod na tanong →',
+    hint: 'Narito ang munting pahiwatig: '
+  };
+}
+
+function getQuestionHint() {
+  const id = currentActivity?.id || '';
+  const hints = {
+    en: {
+      sounds: 'Listen to the letter sound again. Find the picture that starts with that sound.',
+      letters: 'Look at the letter shape. You can listen to it again.',
+      vowels: 'Listen to the first sound in the word. Which picture starts the same way?',
+      cvc: 'Say each sound slowly, then slide the sounds together.',
+      ending: 'Say the whole word slowly. Listen carefully to its last sound.',
+      rhyming: 'Listen to the ending of the word. Find another word with the same ending sound.',
+      syllables: 'Clap the word parts slowly. Count the claps.',
+      counting: 'Point to each picture as you count. Count each one only once.',
+      numberorder: 'Look at the numbers in order. What number comes just before or after?',
+      numberpatterns: 'Look at how the numbers change. Is the pattern going up or down?',
+      patterns: 'Look at the colors or shapes. What part repeats?',
+      shapes: 'Look at the corners and sides of each shape.',
+      sequence: 'Think about what usually happens next in everyday life.',
+      math: 'Count slowly. You can use your fingers or the pictures.',
+      subtraction: 'Start with all the objects, then take some away and count what remains.',
+      multiplication: 'Count each group, then count all the groups together.',
+      placevalue: 'Remember: one ten is a group of ten. Count the tens first, then the ones.',
+      vocabulary: 'Think about what the word means. Which picture or word matches it?',
+      sightwords: 'Look carefully at every letter in the word. Find the same word.',
+      sentences: 'Read or listen to the whole sentence. Think about what it tells you.',
+      story: 'Look back at the story. Find the part that helps answer the question.',
+      moreless: 'Compare the groups. Which group has more or fewer things?',
+      oddoneout: 'Look at what each item is. Which one is different from the others?',
+      picture: 'Look at the picture clues. Which choice matches the question?',
+      communication: 'Think about what you need right now. Choose the message that tells someone.'
+    },
+    fil: {
+      sounds: 'Pakinggan ulit ang tunog ng titik. Hanapin ang larawang nagsisimula sa tunog na iyon.',
+      letters: 'Tingnan ang hugis ng titik. Puwede mo itong pakinggan ulit.',
+      vowels: 'Pakinggan ang unang tunog ng salita. Aling larawan ang nagsisimula sa ganoong tunog?',
+      cvc: 'Bigkasin nang dahan-dahan ang bawat tunog, saka pagsamahin ang mga ito.',
+      ending: 'Bigkasin nang dahan-dahan ang salita. Pakinggan ang huling tunog nito.',
+      rhyming: 'Pakinggan ang hulihan ng salita. Hanapin ang salitang magkapareho ang tunog sa hulihan.',
+      syllables: 'Palakpakan nang dahan-dahan ang bawat pantig. Bilangin ang palakpak.',
+      counting: 'Ituro ang bawat larawan habang bumibilang. Isang beses lang bilangin ang bawat isa.',
+      numberorder: 'Tingnan ang ayos ng mga numero. Ano ang nauuna o sumusunod?',
+      numberpatterns: 'Tingnan kung paano nagbabago ang mga numero. Pataas ba o pababa ang pattern?',
+      patterns: 'Tingnan ang mga kulay o hugis. Aling bahagi ang nauulit?',
+      shapes: 'Tingnan ang mga sulok at gilid ng bawat hugis.',
+      sequence: 'Isipin kung ano ang karaniwang kasunod na nangyayari sa araw-araw.',
+      math: 'Dahan-dahang magbilang. Puwede mong gamitin ang daliri o mga larawan.',
+      subtraction: 'Bilangin muna ang lahat, alisin ang ilan, at bilangin ang natira.',
+      multiplication: 'Bilangin ang bawat pangkat, saka bilangin ang lahat ng pangkat.',
+      placevalue: 'Tandaan: ang isang sampuan ay pangkat na may sampu. Bilangin muna ang sampuan, saka ang isahan.',
+      vocabulary: 'Isipin ang kahulugan ng salita. Aling larawan o salita ang katugma nito?',
+      sightwords: 'Tingnan nang mabuti ang bawat titik. Hanapin ang kaparehong salita.',
+      sentences: 'Basahin o pakinggan ang buong pangungusap. Isipin kung ano ang sinasabi nito.',
+      story: 'Balikan ang kuwento. Hanapin ang bahaging makatutulong sa pagsagot.',
+      moreless: 'Paghambingin ang mga pangkat. Alin ang mas marami o mas kaunti?',
+      oddoneout: 'Tingnan kung ano ang bawat bagay. Alin ang naiiba sa iba?',
+      picture: 'Tingnan ang mga palatandaan sa larawan. Aling sagot ang tugma sa tanong?',
+      communication: 'Isipin kung ano ang kailangan mo ngayon. Piliin ang mensaheng makapagsasabi nito.'
+    }
+  };
+  return hints[language][id] || (language === 'en'
+    ? 'Look carefully at each picture. You can listen to the question again.'
+    : 'Tingnan nang mabuti ang bawat larawan. Puwede mong pakinggan ulit ang tanong.');
+}
+
+function showCorrectionChoice() {
+  const copy = localizedCorrectionCopy();
+  $('correctionPanel').classList.remove('hidden', 'answer-revealed');
+  $('correctionTitle').textContent = currentQuestionAttempts > 1 ? copy.retryTitle : copy.title;
+  const message = currentQuestionAttempts > 1
+    ? `${copy.first} ${copy.hint}${getQuestionHint()}`
+    : copy.first;
+  $('correctionMessage').textContent = message;
+  $('retryAnswerBtn').textContent = copy.tryAgain;
+  $('showAnswerBtn').textContent = copy.showButton;
+  $('correctionActions').classList.remove('hidden');
+  $('correctionRevealTools').classList.add('hidden');
+}
+
+function retryAnswer() {
+  if (answered) return;
+  $('correctionPanel').classList.add('hidden');
+  $('typedAnswer').value = '';
+  if ($('typeAnswerForm').closest('details').open) $('typedAnswer').focus({ preventScroll: true });
+  else $('answerGrid').querySelector('button')?.focus({ preventScroll: true });
+  $('feedback').textContent = language === 'en' ? 'You can do it. Take another look! 🌱' : 'Kaya mo iyan. Tingnan natin ulit! 🌱';
+  $('feedback').className = 'feedback gentle-feedback';
+}
+
+function correctAnswerDetails(question) {
+  const answerSymbol = question.answerByLanguage?.[language] || question.answer;
+  const questionOptions = question.optionsByLanguage?.[language] || question.options || [];
+  const correctOption = questionOptions.find(([symbol, label]) =>
+    normalize(symbol) === normalize(answerSymbol) || normalize(langValue(label)) === normalize(answerSymbol)
+  );
+  if (!correctOption) return { symbol: answerSymbol, label: String(answerSymbol ?? '') };
+  const [symbol, labelValue] = correctOption;
+  const label = langValue(labelValue);
+  return { symbol, label: label && normalize(label) !== normalize(symbol) ? label : '' };
+}
+
+function revealCorrectAnswer() {
+  if (!currentActivity || answered) return;
+  const question = currentQuestions[currentQuestion];
+  const copy = localizedCorrectionCopy();
+  const answer = correctAnswerDetails(question);
+  currentAssistedAnswers += 1;
+  answered = true;
+
+  const answerDisplay = [answer.symbol, answer.label].filter(Boolean).join(' ');
+  let explanation = question.explanationByLanguage?.[language] || question.explanation || '';
+  if (!explanation && question.letter) {
+    const sound = langValue(question.phonemeLabel);
+    const word = langValue(question.word);
+    explanation = language === 'en'
+      ? `The letter ${question.letter} makes the /${sound}/ sound. ${question.letter} is for ${word}.`
+      : `Ang titik ${question.letter} ay may tunog na /${sound}/. ${question.letter} ay para sa ${word}.`;
+  }
+  if (!explanation) explanation = language === 'en'
+    ? `Look! ${answerDisplay} is the answer. We can remember it together.`
+    : `Tingnan! ${answerDisplay} ang sagot. Puwede natin itong tandaan nang magkasama.`;
+
+  $('correctionPanel').classList.remove('hidden');
+  $('correctionPanel').classList.add('answer-revealed');
+  $('correctionTitle').textContent = copy.shownTitle;
+  $('correctionMessage').textContent = `${copy.shownPrefix} ${answerDisplay}. ${explanation}`;
+  $('correctionActions').classList.add('hidden');
+  $('correctionRevealTools').classList.remove('hidden');
+  $('hearCorrectionBtn').textContent = language === 'en' ? '🔊 Hear the answer' : '🔊 Pakinggan ang sagot';
+  $('feedback').textContent = language === 'en' ? 'Now we know a little more. ⭐' : 'May bago na tayong natutuhan. ⭐';
+  $('feedback').className = 'feedback assisted-feedback';
+
+  $('answerGrid').querySelectorAll('button').forEach(btn => {
+    btn.disabled = true;
+    if (normalize(btn.dataset.answer) === normalize(answer.symbol)) btn.classList.add('correct-choice');
+  });
+  $('typedAnswer').disabled = true;
+  $('typeAnswerForm').querySelector('button').disabled = true;
+  $('nextPuzzleBtn').textContent = currentQuestion === currentQuestions.length - 1
+    ? (language === 'en' ? 'Finish →' : 'Tapusin →')
+    : copy.next;
+  $('nextPuzzleBtn').classList.remove('hidden');
+  $('roundProgress').style.width = `${(currentQuestion + 1) / currentQuestions.length * 100}%`;
+  $('correctionPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
 function checkAnswer(value) {
   if (!currentActivity || answered) return;
   const question = currentQuestions[currentQuestion];
-  currentQuestionAttempts += 1;
   const normalized = normalize(value);
+  if (!normalized) {
+    $('feedback').textContent = language === 'en' ? 'Choose a picture or type an answer when you are ready.' : 'Pumili ng larawan o i-type ang sagot kapag handa ka na.';
+    $('feedback').className = 'feedback';
+    return;
+  }
+  currentQuestionAttempts += 1;
   const answerSymbol = question.answerByLanguage?.[language] || question.answer;
   const questionOptions = question.optionsByLanguage?.[language] || question.options || [];
   const selectedChoice = questionOptions.find(([symbol, label]) =>
     normalize(symbol) === normalized || normalize(langValue(label)) === normalized
   );
+  // Feelings and other open-response activities are sharing, not right/wrong tests.
   const valid = question.anyAnswer
-    ? Boolean(selectedChoice)
+    ? (Boolean(selectedChoice) || Boolean(normalized))
     : [answerSymbol, ...(question.accepted || [])].some(answer => normalize(answer) === normalized);
   if (!valid) {
-    $('feedback').textContent = t('tryAgain');
+    $('feedback').textContent = language === 'en' ? 'Every explorer learns by trying. 💛' : 'Natututo ang bawat explorer sa pagsubok. 💛';
     $('feedback').className = 'feedback gentle-feedback';
+    showCorrectionChoice();
     return;
   }
   answered = true;
   currentCorrect += 1;
   if (currentQuestionAttempts === 1) currentFirstTryCorrect += 1;
-  $('feedback').textContent = question.feedbackByLanguage?.[language] || t('correct');
+  $('correctionPanel').classList.add('hidden');
+  $('feedback').textContent = currentQuestionAttempts > 1
+    ? (language === 'en' ? 'You kept trying and found it! ⭐' : 'Nagpatuloy ka at nahanap mo ang sagot! ⭐')
+    : (question.feedbackByLanguage?.[language] || t('correct'));
   $('feedback').className = 'feedback correct-feedback';
   if (voicePreferences.cheers) {
     const praise = question.anyAnswer
@@ -610,6 +798,9 @@ function checkAnswer(value) {
   });
   $('typedAnswer').disabled = true;
   $('typeAnswerForm').querySelector('button').disabled = true;
+  $('nextPuzzleBtn').textContent = currentQuestion === currentQuestions.length - 1
+    ? (language === 'en' ? 'Finish →' : 'Tapusin →')
+    : (language === 'en' ? 'Next question →' : 'Susunod na tanong →');
   $('nextPuzzleBtn').classList.remove('hidden');
   $('roundProgress').style.width = `${(currentQuestion + 1) / currentQuestions.length * 100}%`;
 }
@@ -626,6 +817,11 @@ function advancePuzzle() {
   $('quitPuzzleBtn').classList.add('hidden');
   $('completionReview').classList.remove('hidden');
   $('reviewSaved').classList.add('hidden');
+  const independentChoice = document.querySelector('[data-support="independent"]');
+  independentChoice.disabled = currentAssistedAnswers > 0;
+  independentChoice.title = currentAssistedAnswers > 0
+    ? (language === 'en' ? 'Tavi showed at least one answer, so record this as supported practice.' : 'Nagpakita si Tavi ng kahit isang sagot, kaya itala ito bilang pagsasanay na may tulong.')
+    : '';
   $('finishTitle').textContent = language === 'en' ? 'You did it! Great effort!' : 'Nagawa mo! Mahusay ang pagsisikap mo!';
   $('supportQuestion').textContent = language === 'en'
     ? 'Grown-up: how did he complete this activity?'
@@ -723,11 +919,13 @@ function saveActivityReview(support) {
   session.total = (session.total || 0) + 1;
   session.lastAccuracy = Math.round((currentCorrect / currentQuestions.length) * 100);
   session.lastFirstTry = Math.round((currentFirstTryCorrect / currentQuestions.length) * 100);
-  session.lastSupport = support;
-  if (support === 'independent') session.independent = (session.independent || 0) + 1;
-  else if (support === 'hint') session.supported = (session.supported || 0) + 1;
-  else if (support === 'together') session.together = (session.together || 0) + 1;
-  else session.skipped = (session.skipped || 0) + 1;
+  session.lastAssistedAnswers = currentAssistedAnswers;
+  const recordedSupport = support === 'independent' && currentAssistedAnswers > 0 ? 'hint' : support;
+  session.lastSupport = recordedSupport;
+  if (recordedSupport === 'independent') session.independent = (session.independent || 0) + 1;
+  else if (recordedSupport === 'hint') session.supported = (session.supported || 0) + 1;
+  else if (recordedSupport === 'together') session.together = (session.together || 0) + 1;
+  else if (recordedSupport === 'skipped') session.skipped = (session.skipped || 0) + 1;
   state.learning.sessions[id] = session;
 
   if (!state.done.includes(id)) {
@@ -746,11 +944,13 @@ function saveActivityReview(support) {
   $('reviewSavedTitle').textContent = language === 'en' ? 'Mission complete!' : 'Tapos na ang misyon!';
   const messages = {
     independent: copyMessage('bySelf'),
-    hint: copyMessage('withHint'),
+    hint: currentAssistedAnswers > 0
+      ? (language === 'en' ? `Tavi showed ${currentAssistedAnswers} answer(s). This is saved as supported practice.` : `Ipinakita ni Tavi ang ${currentAssistedAnswers} sagot. Naka-save ito bilang pagsasanay na may tulong.`)
+      : copyMessage('withHint'),
     together: copyMessage('together'),
     skipped: copyMessage('skipped')
   };
-  $('reviewSavedText').textContent = `${messages[support] || messages.skipped} ${support === 'independent' && session.independent >= 2 ? (language === 'en' ? 'The next step is ready!' : 'Handa na ang susunod na hakbang!') : support === 'independent' ? copyMessage('independent') : copyMessage('supported')}`;
+  $('reviewSavedText').textContent = `${messages[recordedSupport] || messages.skipped} ${recordedSupport === 'independent' && session.independent >= 2 ? (language === 'en' ? 'The next step is ready!' : 'Handa na ang susunod na hakbang!') : recordedSupport === 'independent' ? copyMessage('independent') : copyMessage('supported')}`;
   $('continuePathBtn').textContent = language === 'en' ? 'Next mission ➜' : 'Susunod na misyon ➜';
   $('backTrailBtn').textContent = language === 'en' ? 'Back to my trail' : 'Bumalik sa aking landas';
   $('reviewSaved').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -774,9 +974,10 @@ function renderObservationRows() {
     const status = active
       ? (independent ? missionCopy[language].obsIndependent.replace('{n}', independent) : (supported ? missionCopy[language].obsHelp.replace('{n}', supported) : missionCopy[language].laneStart))
       : missionCopy[language].obsReady;
-    const metric = session.lastFirstTry !== undefined
-      ? (language === 'en' ? `Last first-try accuracy: ${session.lastFirstTry}%` : `Tamang sagot sa unang subok: ${session.lastFirstTry}%`)
-      : '';
+    const metrics = [];
+    if (session.lastFirstTry !== undefined) metrics.push(language === 'en' ? `First-try answers: ${session.lastFirstTry}%` : `Tamang sagot sa unang subok: ${session.lastFirstTry}%`);
+    if (session.lastAssistedAnswers > 0) metrics.push(language === 'en' ? `Answers shown: ${session.lastAssistedAnswers}` : `Mga sagot na ipinakita: ${session.lastAssistedAnswers}`);
+    const metric = metrics.join(' • ');
     return `<div class="observation-row"><span class="observation-icon">${lane === 'read' ? '🔤' : lane === 'puzzles' ? '🧩' : '🔢'}</span><div><strong>${labels[lane]}</strong><small>${status}${metric ? ` • ${metric}` : ''}</small></div><span class="observation-count">${independent}/2</span></div>`;
   }).join('');
 }
@@ -875,6 +1076,9 @@ document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('clic
 $('backToActivities').addEventListener('click', () => closePuzzle());
 $('quitPuzzleBtn').addEventListener('click', () => { $('feedback').textContent = t('breakMessage'); closePuzzle(); });
 $('nextPuzzleBtn').addEventListener('click', advancePuzzle);
+$('retryAnswerBtn').addEventListener('click', retryAnswer);
+$('showAnswerBtn').addEventListener('click', revealCorrectAnswer);
+$('hearCorrectionBtn').addEventListener('click', () => speakText($('correctionMessage').textContent, language));
 $('readPromptBtn').addEventListener('click', readPrompt);
 $('hearLetterSoundBtn').addEventListener('click', hearLetterSound);
 $('hearExampleWordBtn').addEventListener('click', hearExampleWord);
