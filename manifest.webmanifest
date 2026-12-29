@@ -1,1 +1,30 @@
-{"name":"Dragon Academy","short_name":"Dragon Academy","start_url":"./","display":"standalone","background_color":"#f5f8fa","theme_color":"#10243b","description":"An offline-friendly learning adventure for young learners."}
+{
+  "name": "Dragon Academy - Learning Adventure",
+  "short_name": "Dragon Academy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f8fa",
+  "theme_color": "#10243b",
+  "description": "A calm, bilingual dragon adventure with reading, number and picture puzzles for young learners.",
+  "icons": [
+    {
+      "src": "dragon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "dragon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "dragon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
