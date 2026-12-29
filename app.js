@@ -2,10 +2,10 @@
 
 const translations = {
   en: {
-    welcome: 'HELLO, EXPLORER!', heroTitle: 'Ready for a<br><em>dragon adventure?</em>', heroText: 'Kian and Tavi are ready to learn and play with you!', startBtn: '▶ Let’s start!', browseBtn: 'Choose a game', heroNote: 'Tap a choice. Take your time. You can ask for help.', dragonStars: 'Dragon stars', questsDone: 'Games completed', riderLevel: 'Rider level', yourPace: 'Your pace', noRush: 'No rush. Take breaks.', navActivities: '🧩 Activities', navVideos: '▶ Learning videos', navGrownups: '👨‍👩‍👦 Grown-ups', chooseQuest: 'PICK ONE ADVENTURE', activitiesTitle: 'What shall we do today?', activitiesSub: 'Choose one big button to begin.', smallSteps: 'Every try is a win!', readIt: 'Hear the question', stopVoice: 'Stop sound', typeAnswer: 'Type your answer', checkAnswer: 'Check', pickOrType: 'You can take your time.', nextPuzzle: 'Next game →', pauseBtn: '🌿 Take a break', backActivities: 'Back to games', watchLearn: 'WATCH & LEARN', videoTitle: 'A little video time', videoSub: 'Short, selected learning videos for when Wi-Fi is available.', alphablocksDesc: 'Letters and sounds that join together to make words.', numberblocksDesc: 'See numbers, counting and simple maths in action.', depedDesc: 'Filipino and English lessons from the DepEd TV collection.', watchSelected: 'Watch selected video ↗', openCollection: 'Open DepEd TV collection ↗', offlineTitle: 'What works offline?', offlineText: 'After the website loads once, activities and saved progress can work offline on that device. Videos still need Wi-Fi unless the video service provides an official offline option.', breakTag: 'BREAK TIME', breakTitle: 'Dragon movie break', breakText: 'Take a short rest. Ask a grown-up to open the official movie page and choose an authorized trailer or clip.', officialTrailer: 'Open official movie page ↗', copyrightNote: 'This website does not store movie clips. A grown-up should choose authorized video.', grownupCorner: 'GROWN-UP CORNER', grownupsTitle: 'A few helpful notes', grownupsSub: 'Use this as a practice companion, not a test.', gentleTitle: 'Keep it encouraging', gentleText: 'Try one short activity at a time. Praise effort, allow extra thinking time, and stop when he needs a break.', communicationTitle: 'Many ways to answer', communicationText: 'He can tap, type, point, or tell you his answer. The website does not use a microphone or require speech.', schoolTitle: 'Connect with his SPED teacher', schoolText: 'Ask which letters, sounds, words, number skills, and communication goals he is practising so home activities can support the same goals.', privacyTitle: 'Private and simple', privacyText: 'No account, chat, microphone, or child profile is needed. Progress stays in this browser on this device.', riderProgress: 'RIDER PROGRESS', rewardIntro: 'Complete puzzles to earn dragon stars.', resetButton: 'Reset progress (grown-up)', deviceNote: 'Note: Each device has its own saved progress. GitHub Pages hosts the website, but it does not automatically sync stars between a phone and computer.', footerText: 'Made for curious minds and brave little steps.', correct: 'That is right! Great work! ⭐', tryAgain: 'Good try. Let’s look again. You can try another answer.', puzzleComplete: 'Puzzle set complete! You earned 3 stars! ⭐', practicedAgain: 'You finished this puzzle set again. Great practice!', alreadyDone: 'Already completed', puzzleCount: 'Game {n} of {total}', readUnavailable: 'Audio is not available in this browser. You can still read or ask a grown-up to read it.', breakMessage: 'That’s okay. We can continue whenever you are ready.', typePlaceholder: 'Type here…', startHere: 'Start here', wordPlay: 'Word play', numberPlay: 'Number play', thinkingPuzzles: 'Thinking puzzles', stories: 'Stories', completed: 'Completed', playNow: 'Play this game', levelTag: 'Practice activity', progressTitle: 'Progress saved on this device', videoSupervision: 'Video links open external sites. A grown-up should choose the video and stay nearby because those sites may show other recommendations.', languagePlay: 'Word meaning', challengePlay: 'Number challenge', communicationPlay: 'Communication choices', companionLine: 'Your adventure buddies!', pathReadTitle: 'Read & Sounds', pathReadText: 'Letters, sounds and words', pathPuzzleTitle: 'Puzzles', pathPuzzleText: 'Look, think and choose', pathNumberTitle: 'Numbers', pathNumberText: 'Count and solve', pathTalkTitle: 'Communication', pathTalkText: 'Choose what you need', allPaths: 'All adventures', pickGame: 'Choose a game to play.', chooseAnswer: 'Tap the answer that you think is right.', typeInstead: 'Want to type your answer?', videoPanelTitle: 'Watch & learn', videoPanelText: 'Videos to watch with a grown-up', grownupPanelTitle: 'Grown-up corner', grownupPanelText: 'Progress and helpful notes'
+    welcome: 'HELLO, EXPLORER!', heroTitle: 'Ready for a<br><em>dragon adventure?</em>', heroText: 'Kian and Tavi are ready to learn and play with you!', startBtn: '▶ Let’s start!', browseBtn: 'Choose a game', heroNote: 'Tap a choice. Take your time. You can ask for help.', dragonStars: 'Dragon stars', questsDone: 'Games completed', riderLevel: 'Rider level', yourPace: 'Your pace', noRush: 'No rush. Take breaks.', navActivities: '🧩 Activities', navVideos: '▶ Learning videos', navGrownups: '👨‍👩‍👦 Grown-ups', chooseQuest: 'PICK ONE ADVENTURE', activitiesTitle: 'What shall we do today?', activitiesSub: 'Choose one big button to begin.', smallSteps: 'Every try is a win!', readIt: 'Hear the question', stopVoice: 'Stop sound', typeAnswer: 'Type your answer', checkAnswer: 'Check', pickOrType: 'You can take your time.', nextPuzzle: 'Next game →', pauseBtn: '🌿 Take a break', backActivities: 'Back to games', watchLearn: 'WATCH & LEARN', videoTitle: 'A little video time', videoSub: 'Short, selected learning videos for when Wi-Fi is available.', alphablocksDesc: 'Letters and sounds that join together to make words.', numberblocksDesc: 'See numbers, counting and simple maths in action.', depedDesc: 'A Filipino Kinder lesson about names and identity.', watchSelected: '▶ Watch here', openCollection: 'Open DepEd TV collection ↗', offlineTitle: 'What works offline?', offlineText: 'After the website loads once, activities and saved progress can work offline on that device. Videos still need Wi-Fi unless the video service provides an official offline option.', breakTag: 'BREAK TIME', breakTitle: 'Dragon movie break', breakText: 'Take a short rest and watch an official trailer with a grown-up.', officialTrailer: '▶ Watch trailer here', copyrightNote: 'This website does not store movie clips. A grown-up should choose authorized video.', grownupCorner: 'GROWN-UP CORNER', grownupsTitle: 'A few helpful notes', grownupsSub: 'Use this as a practice companion, not a test.', gentleTitle: 'Keep it encouraging', gentleText: 'Try one short activity at a time. Praise effort, allow extra thinking time, and stop when he needs a break.', communicationTitle: 'Many ways to answer', communicationText: 'He can tap, type, point, or tell you his answer. The website does not use a microphone or require speech.', schoolTitle: 'Connect with his SPED teacher', schoolText: 'Ask which letters, sounds, words, number skills, and communication goals he is practising so home activities can support the same goals.', privacyTitle: 'Private and simple', privacyText: 'No account, chat, microphone, or child profile is needed. Progress stays in this browser on this device.', riderProgress: 'RIDER PROGRESS', rewardIntro: 'Complete puzzles to earn dragon stars.', resetButton: 'Reset progress (grown-up)', deviceNote: 'Note: Each device has its own saved progress. GitHub Pages hosts the website, but it does not automatically sync stars between a phone and computer.', footerText: 'Made for curious minds and brave little steps.', correct: 'That is right! Great work! ⭐', tryAgain: 'Good try. Let’s look again. You can try another answer.', puzzleComplete: 'Puzzle set complete! You earned 3 stars! ⭐', practicedAgain: 'You finished this puzzle set again. Great practice!', alreadyDone: 'Already completed', puzzleCount: 'Game {n} of {total}', readUnavailable: 'Audio is not available in this browser. You can still read or ask a grown-up to read it.', breakMessage: 'That’s okay. We can continue whenever you are ready.', typePlaceholder: 'Type here…', startHere: 'Start here', wordPlay: 'Word play', numberPlay: 'Number play', thinkingPuzzles: 'Thinking puzzles', stories: 'Stories', completed: 'Completed', playNow: 'Play this game', levelTag: 'Practice activity', progressTitle: 'Progress saved on this device', videoSupervision: 'A grown-up should choose the video and stay nearby. Videos play inside this website.', languagePlay: 'Word meaning', challengePlay: 'Number challenge', communicationPlay: 'Communication choices', companionLine: 'Your adventure buddies!', pathReadTitle: 'Read & Sounds', pathReadText: 'Letters, sounds and words', pathPuzzleTitle: 'Puzzles', pathPuzzleText: 'Look, think and choose', pathNumberTitle: 'Numbers', pathNumberText: 'Count and solve', pathTalkTitle: 'Communication', pathTalkText: 'Choose what you need', allPaths: 'All adventures', pickGame: 'Choose a game to play.', chooseAnswer: 'Tap the answer that you think is right.', typeInstead: 'Want to type your answer?', videoPanelTitle: 'Watch & learn', videoPanelText: 'Videos to watch with a grown-up', grownupPanelTitle: 'Grown-up corner', grownupPanelText: 'Progress and helpful notes'
   },
   fil: {
-    welcome: 'HELLO, EXPLORER!', heroTitle: 'Handa ka na ba sa<br><em>dragon adventure?</em>', heroText: 'Handa nang matuto at maglaro sina Kian at Tavi kasama ka!', startBtn: '▶ Simulan na!', browseBtn: 'Pumili ng laro', heroNote: 'Pumili at pindutin. Dahan-dahan lang. Puwedeng humingi ng tulong.', dragonStars: 'Mga bituin ng dragon', questsDone: 'Natapos na laro', riderLevel: 'Antas ng rider', yourPace: 'Sarili mong bilis', noRush: 'Walang kailangang madaliin.', navActivities: '🧩 Mga gawain', navVideos: '▶ Mga araling video', navGrownups: '👨‍👩‍👦 Para sa nakatatanda', chooseQuest: 'PUMILI NG ADVENTURE', activitiesTitle: 'Ano ang gusto mong gawin?', activitiesSub: 'Pumili ng isang malaking button para magsimula.', smallSteps: 'Bawat pagsubok ay panalo!', readIt: 'Pakinggan ang tanong', stopVoice: 'Itigil ang tunog', typeAnswer: 'I-type ang sagot', checkAnswer: 'Suriin', pickOrType: 'Dahan-dahan lang. May oras ka.', nextPuzzle: 'Susunod na laro →', pauseBtn: '🌿 Magpahinga muna', backActivities: 'Bumalik sa mga laro', watchLearn: 'MANOOD AT MATUTO', videoTitle: 'Kaunting oras para sa video', videoSub: 'Maiikling piling araling video kapag may Wi-Fi.', alphablocksDesc: 'Mga titik at tunog na pinagsasama upang makabuo ng salita.', numberblocksDesc: 'Kilalanin ang mga numero, pagbibilang at simpleng math.', depedDesc: 'Mga araling Filipino at English mula sa DepEd TV.', watchSelected: 'Panoorin ang napiling video ↗', openCollection: 'Buksan ang koleksiyon ng DepEd TV ↗', offlineTitle: 'Ano ang puwedeng gawin offline?', offlineText: 'Kapag nabuksan na nang isang beses ang website, puwedeng gumana offline ang mga gawain at naka-save na progreso sa device na iyon. Kailangan pa rin ng Wi-Fi para sa mga video maliban kung may opisyal na offline option ang serbisyo.', breakTag: 'ORAS NG PAHINGA', breakTitle: 'Pahinga kasama ang dragon', breakText: 'Magpahinga muna. Magpatulong sa nakatatanda na buksan ang opisyal na movie page at pumili ng awtorisadong trailer o clip.', officialTrailer: 'Buksan ang opisyal na movie page ↗', copyrightNote: 'Walang movie clip na naka-save sa website. Magpatulong pumili ng awtorisadong video.', grownupCorner: 'PARA SA NAKATATANDA', grownupsTitle: 'Ilang paalala', grownupsSub: 'Gawing katuwang sa pagsasanay, hindi pagsusulit.', gentleTitle: 'Maging mahinahon at positibo', gentleText: 'Isang maikling gawain muna. Purihin ang pagsisikap, bigyan siya ng sapat na oras mag-isip, at magpahinga kapag kailangan.', communicationTitle: 'Maraming paraan ng pagsagot', communicationText: 'Puwedeng pumindot, mag-type, tumuro, o sabihin sa iyo ang sagot. Hindi gumagamit ng mikropono ang website at hindi kailangang magsalita.', schoolTitle: 'Makipag-ugnayan sa SPED teacher', schoolText: 'Alamin kung anong mga titik, tunog, salita, kasanayan sa numero, at layunin sa komunikasyon ang pinag-aaralan niya upang masuportahan din ito sa bahay.', privacyTitle: 'Pribado at simple', privacyText: 'Hindi kailangan ng account, chat, mikropono, o profile ng bata. Nananatili ang progreso sa browser at device na ito.', riderProgress: 'PROGRESO NG RIDER', rewardIntro: 'Kumpletuhin ang mga palaisipan upang makakuha ng mga bituin.', resetButton: 'I-reset ang progreso (nakatatanda)', deviceNote: 'Paalala: May sariling naka-save na progreso ang bawat device. Naka-host sa GitHub Pages ang website, pero hindi kusang nagsi-sync ang mga bituin sa phone at computer.', footerText: 'Para sa mausisang isip at matatapang na maliliit na hakbang.', correct: 'Tama! Mahusay! ⭐', tryAgain: 'Ayos lang. Tingnan ulit natin. Subukan ang ibang sagot.', puzzleComplete: 'Tapos na ang mga palaisipan! May 3 bituin ka! ⭐', practicedAgain: 'Natapos mo ulit ang palaisipan. Mahusay na pagsasanay!', alreadyDone: 'Tapos na', puzzleCount: 'Laro {n} sa {total}', readUnavailable: 'Hindi gumagana ang audio sa browser na ito. Puwede mo pa ring basahin o magpatulong sa nakatatanda.', breakMessage: 'Ayos lang. Maaari tayong magpatuloy kapag handa ka na.', typePlaceholder: 'I-type dito…', startHere: 'Dito magsimula', wordPlay: 'Laro sa salita', numberPlay: 'Laro sa numero', thinkingPuzzles: 'Mga palaisipan', stories: 'Mga kuwento', completed: 'Natapos na', playNow: 'Laruin ito', levelTag: 'Gawain sa pagsasanay', progressTitle: 'Naka-save ang progreso sa device na ito', videoSupervision: 'Bubukas ang mga video link sa ibang website. Magpatulong sa nakatatanda na pumili at manatili sa tabi mo dahil maaari itong magpakita ng iba pang rekomendasyon.', languagePlay: 'Kahulugan ng salita', challengePlay: 'Hamon sa numero', communicationPlay: 'Mga pagpipilian sa komunikasyon', companionLine: 'Mga kasama mo sa adventure!', pathReadTitle: 'Basa at Tunog', pathReadText: 'Mga titik, tunog at salita', pathPuzzleTitle: 'Mga Palaisipan', pathPuzzleText: 'Tumingin, mag-isip at pumili', pathNumberTitle: 'Mga Numero', pathNumberText: 'Magbilang at sumagot', pathTalkTitle: 'Komunikasyon', pathTalkText: 'Piliin ang kailangan mo', allPaths: 'Lahat ng adventure', pickGame: 'Pumili ng larong lalaruin.', chooseAnswer: 'Pindutin ang sagot na sa tingin mo ay tama.', typeInstead: 'Gusto mo bang i-type ang sagot?', videoPanelTitle: 'Manood at matuto', videoPanelText: 'Mga video na puwedeng panoorin kasama ang nakatatanda', grownupPanelTitle: 'Para sa nakatatanda', grownupPanelText: 'Progreso at mahahalagang paalala'
+    welcome: 'HELLO, EXPLORER!', heroTitle: 'Handa ka na ba sa<br><em>dragon adventure?</em>', heroText: 'Handa nang matuto at maglaro sina Kian at Tavi kasama ka!', startBtn: '▶ Simulan na!', browseBtn: 'Pumili ng laro', heroNote: 'Pumili at pindutin. Dahan-dahan lang. Puwedeng humingi ng tulong.', dragonStars: 'Mga bituin ng dragon', questsDone: 'Natapos na laro', riderLevel: 'Antas ng rider', yourPace: 'Sarili mong bilis', noRush: 'Walang kailangang madaliin.', navActivities: '🧩 Mga gawain', navVideos: '▶ Mga araling video', navGrownups: '👨‍👩‍👦 Para sa nakatatanda', chooseQuest: 'PUMILI NG ADVENTURE', activitiesTitle: 'Ano ang gusto mong gawin?', activitiesSub: 'Pumili ng isang malaking button para magsimula.', smallSteps: 'Bawat pagsubok ay panalo!', readIt: 'Pakinggan ang tanong', stopVoice: 'Itigil ang tunog', typeAnswer: 'I-type ang sagot', checkAnswer: 'Suriin', pickOrType: 'Dahan-dahan lang. May oras ka.', nextPuzzle: 'Susunod na laro →', pauseBtn: '🌿 Magpahinga muna', backActivities: 'Bumalik sa mga laro', watchLearn: 'MANOOD AT MATUTO', videoTitle: 'Kaunting oras para sa video', videoSub: 'Maiikling piling araling video kapag may Wi-Fi.', alphablocksDesc: 'Mga titik at tunog na pinagsasama upang makabuo ng salita.', numberblocksDesc: 'Kilalanin ang mga numero, pagbibilang at simpleng math.', depedDesc: 'Isang aralin sa Kinder tungkol sa sariling pangalan at pagkakakilanlan.', watchSelected: '▶ Panoorin dito', openCollection: 'Buksan ang koleksiyon ng DepEd TV ↗', offlineTitle: 'Ano ang puwedeng gawin offline?', offlineText: 'Kapag nabuksan na nang isang beses ang website, puwedeng gumana offline ang mga gawain at naka-save na progreso sa device na iyon. Kailangan pa rin ng Wi-Fi para sa mga video maliban kung may opisyal na offline option ang serbisyo.', breakTag: 'ORAS NG PAHINGA', breakTitle: 'Pahinga kasama ang dragon', breakText: 'Magpahinga muna at manood ng opisyal na trailer kasama ang nakatatanda.', officialTrailer: '▶ Panoorin ang trailer dito', copyrightNote: 'Walang movie clip na naka-save sa website. Magpatulong pumili ng awtorisadong video.', grownupCorner: 'PARA SA NAKATATANDA', grownupsTitle: 'Ilang paalala', grownupsSub: 'Gawing katuwang sa pagsasanay, hindi pagsusulit.', gentleTitle: 'Maging mahinahon at positibo', gentleText: 'Isang maikling gawain muna. Purihin ang pagsisikap, bigyan siya ng sapat na oras mag-isip, at magpahinga kapag kailangan.', communicationTitle: 'Maraming paraan ng pagsagot', communicationText: 'Puwedeng pumindot, mag-type, tumuro, o sabihin sa iyo ang sagot. Hindi gumagamit ng mikropono ang website at hindi kailangang magsalita.', schoolTitle: 'Makipag-ugnayan sa SPED teacher', schoolText: 'Alamin kung anong mga titik, tunog, salita, kasanayan sa numero, at layunin sa komunikasyon ang pinag-aaralan niya upang masuportahan din ito sa bahay.', privacyTitle: 'Pribado at simple', privacyText: 'Hindi kailangan ng account, chat, mikropono, o profile ng bata. Nananatili ang progreso sa browser at device na ito.', riderProgress: 'PROGRESO NG RIDER', rewardIntro: 'Kumpletuhin ang mga palaisipan upang makakuha ng mga bituin.', resetButton: 'I-reset ang progreso (nakatatanda)', deviceNote: 'Paalala: May sariling naka-save na progreso ang bawat device. Naka-host sa GitHub Pages ang website, pero hindi kusang nagsi-sync ang mga bituin sa phone at computer.', footerText: 'Para sa mausisang isip at matatapang na maliliit na hakbang.', correct: 'Tama! Mahusay! ⭐', tryAgain: 'Ayos lang. Tingnan ulit natin. Subukan ang ibang sagot.', puzzleComplete: 'Tapos na ang mga palaisipan! May 3 bituin ka! ⭐', practicedAgain: 'Natapos mo ulit ang palaisipan. Mahusay na pagsasanay!', alreadyDone: 'Tapos na', puzzleCount: 'Laro {n} sa {total}', readUnavailable: 'Hindi gumagana ang audio sa browser na ito. Puwede mo pa ring basahin o magpatulong sa nakatatanda.', breakMessage: 'Ayos lang. Maaari tayong magpatuloy kapag handa ka na.', typePlaceholder: 'I-type dito…', startHere: 'Dito magsimula', wordPlay: 'Laro sa salita', numberPlay: 'Laro sa numero', thinkingPuzzles: 'Mga palaisipan', stories: 'Mga kuwento', completed: 'Natapos na', playNow: 'Laruin ito', levelTag: 'Gawain sa pagsasanay', progressTitle: 'Naka-save ang progreso sa device na ito', videoSupervision: 'Magpatulong sa nakatatanda sa pagpili ng video at manatili siyang malapit. Dito mismo sa website magpe-play ang video.', languagePlay: 'Kahulugan ng salita', challengePlay: 'Hamon sa numero', communicationPlay: 'Mga pagpipilian sa komunikasyon', companionLine: 'Mga kasama mo sa adventure!', pathReadTitle: 'Basa at Tunog', pathReadText: 'Mga titik, tunog at salita', pathPuzzleTitle: 'Mga Palaisipan', pathPuzzleText: 'Tumingin, mag-isip at pumili', pathNumberTitle: 'Mga Numero', pathNumberText: 'Magbilang at sumagot', pathTalkTitle: 'Komunikasyon', pathTalkText: 'Piliin ang kailangan mo', allPaths: 'Lahat ng adventure', pickGame: 'Pumili ng larong lalaruin.', chooseAnswer: 'Pindutin ang sagot na sa tingin mo ay tama.', typeInstead: 'Gusto mo bang i-type ang sagot?', videoPanelTitle: 'Manood at matuto', videoPanelText: 'Mga video na puwedeng panoorin kasama ang nakatatanda', grownupPanelTitle: 'Para sa nakatatanda', grownupPanelText: 'Progreso at mahahalagang paalala'
   }
 };
 
@@ -84,14 +84,143 @@ const pathTitles = {
   fil: {read:'Basa at Tunog', puzzles:'Mga Palaisipan', numbers:'Mga Numero', talk:'Komunikasyon'}
 };
 
+// The path rotates across reading, thinking and number skills. A skill advances
+// after two independently completed sessions confirmed by a grown-up.
+const learningLanes = {
+  read: ['sounds', 'letters', 'syllables', 'vocabulary', 'sentences', 'story'],
+  puzzles: ['picture', 'patterns'],
+  numbers: ['counting', 'math', 'numberpatterns']
+};
+const learningLaneOrder = ['read', 'puzzles', 'numbers'];
+const defaultStartingSkills = { read: 'sounds', puzzles: 'picture', numbers: 'counting' };
+const missionCopy = {
+  en: {
+    read: ['Word Woods', 'Listen to a sound and find its picture.', '🌱 Starter step', 'A little more practice', 'Ready for a new challenge'],
+    puzzles: ['Riddle Ridge', 'Look carefully and choose what belongs.', '🌱 Starter step', 'A little more practice', 'Ready for a new challenge'],
+    numbers: ['Number Bay', 'Count the things you can see.', '🌱 Starter step', 'A little more practice', 'Ready for a new challenge'],
+    first: 'FIRST FLIGHT', step: 'NEXT STEP', mission: 'MISSION', starter: 'Your first little challenge', mastered: 'All first steps are complete! Choose an island to keep exploring.',
+    independent: 'Great! Two independent tries unlock the next step.', supported: 'That is good practice. We will keep this step ready for another try.',
+    bySelf: 'He completed it independently.', withHint: 'He completed it with a little help.', together: 'You worked through it together.', skipped: 'Practice saved. Support level was not recorded.',
+    laneStart: 'Starting out', laneProgress: 'Independent tries: {n} of 2', laneReady: 'Next step unlocked', laneMastered: 'Trail explored',
+    obsIndependent: '{n} / 2 independent sessions', obsReady: 'Next step unlocked', obsHelp: '{n} practice sessions with support',
+    videoOffline: 'Video streaming needs Wi-Fi. The player stays inside this website.',
+    teacherSaved: 'Learning settings saved on this device.'
+  },
+  fil: {
+    read: ['Gubat ng mga Salita', 'Pakinggan ang tunog at hanapin ang larawan.', '🌱 Unang hamon', 'Kaunting dagdag na pagsasanay', 'Handa na sa bagong hamon'],
+    puzzles: ['Gulod ng Palaisipan', 'Tumingin nang mabuti at piliin ang bagay.', '🌱 Unang hamon', 'Kaunting dagdag na pagsasanay', 'Handa na sa bagong hamon'],
+    numbers: ['Look ng Numero', 'Bilangin ang mga bagay na nakikita mo.', '🌱 Unang hamon', 'Kaunting dagdag na pagsasanay', 'Handa na sa bagong hamon'],
+    first: 'UNANG LIPAD', step: 'SUSUNOD NA HAKBANG', mission: 'MISYON', starter: 'Ang una mong munting hamon', mastered: 'Tapos na ang mga unang hakbang! Pumili ng isla para magpatuloy.',
+    independent: 'Mahusay! Dalawang pagsubok nang mag-isa para mabuksan ang susunod na hakbang.', supported: 'Magandang pagsasanay ito. Uulitin pa natin ang hakbang na ito.',
+    bySelf: 'Natapos niya nang mag-isa.', withHint: 'Natapos niya nang may kaunting tulong.', together: 'Sabay ninyong ginawa ang gawain.', skipped: 'Na-save ang pagsasanay. Hindi naitala ang uri ng tulong.',
+    laneStart: 'Magsisimula pa lang', laneProgress: 'Sariling pagsubok: {n} sa 2', laneReady: 'Bukas na ang susunod na hakbang', laneMastered: 'Natuklasan na ang landas',
+    obsIndependent: '{n} / 2 sesyon nang mag-isa', obsReady: 'Bukas na ang susunod na hakbang', obsHelp: '{n} sesyon na may tulong',
+    videoOffline: 'Kailangan ng Wi-Fi para mag-stream ng video. Mananatili ang player sa website na ito.',
+    teacherSaved: 'Na-save ang mga setting ng pag-aaral sa device na ito.'
+  }
+};
+
+const adventureText = {
+  en: {
+    trailEyebrow: "TAVI'S PERSONAL LEARNING TRAIL", trailTitle: 'Your next dragon mission', trailIntro: 'A few little steps today. Bigger adventures as you grow!',
+    mapEyebrow: 'YOUR ADVENTURE MAP', mapTitle: 'Choose an island', mapNote: 'Tap any island to explore',
+    readTitle: 'Word Woods', readSub: 'Letters, sounds & words', puzzleTitle: 'Riddle Ridge', puzzleSub: 'Look, match & figure it out',
+    numberTitle: 'Number Bay', numberSub: 'Count, add & discover', talkTitle: 'Friendship Camp', talkSub: 'Share what you need', reassurance: '💛 No timers. No losing. You can ask for help or take a break.',
+    backTrail: '← Back to my trail', chooseGame: 'Choose a game to play.',
+    finishTitle: 'You did it! Great effort!', supportQuestion: 'Grown-up: how did he complete this activity?',
+    independent: 'By himself', independentSub: 'No adult help needed', hint: 'With a little help', hintSub: 'A hint or reminder', together: 'We did it together', togetherSub: 'Worked side by side', skipSupport: 'Skip for now',
+    reviewTitle: 'Mission complete!', continuePath: 'Next mission ➜', backTrailButton: 'Back to my trail',
+    teacherEyebrow: 'SPED TEACHER GUIDANCE', teacherTitle: 'Choose his starting point', teacherIntro: 'Ask his SPED teacher which skill to practise first. These settings only change the practice path; they do not diagnose or grade him.',
+    readStart: 'Reading start', puzzleStart: 'Puzzle start', numberStart: 'Numbers start', notesLabel: 'Teacher notes / goals (optional)', notesPlaceholder: 'Example: practising /m/ and /s/ sounds, counting to 5, asking for help...', saveTeacher: 'Save learning settings',
+    observationEyebrow: 'LEARNING OBSERVATIONS', observationTitle: 'Skills practised', observationText: 'These are practice notes from this device. Use them to discuss progress with his teacher.',
+    videoNow: 'NOW PLAYING IN DRAGON ACADEMY', videoClose: '✕ Close', videoNote: '📶 This video streams inside this page and needs Wi-Fi. Some publishers block embedded playback. Close it when you are finished.',
+    videoSupervision: 'A grown-up should choose the video and stay nearby. Videos play inside this website.',
+    breakText: 'Take a short rest and watch an official trailer with a grown-up.'
+  },
+  fil: {
+    trailEyebrow: 'PERSONAL NA LANDAS NG PAG-AARAL NI TAVI', trailTitle: 'Ang susunod mong misyon', trailIntro: 'Kaunting hakbang muna ngayon. Mas malalaking adventure habang natututo ka!',
+    mapEyebrow: 'MAPA NG IYONG ADVENTURE', mapTitle: 'Pumili ng isla', mapNote: 'Pindutin ang isla para tuklasin',
+    readTitle: 'Gubat ng mga Salita', readSub: 'Mga titik, tunog at salita', puzzleTitle: 'Gulod ng Palaisipan', puzzleSub: 'Tumingin, magpares at mag-isip',
+    numberTitle: 'Look ng Numero', numberSub: 'Magbilang at tumuklas', talkTitle: 'Kampo ng Pagkakaibigan', talkSub: 'Ibahagi ang kailangan mo', reassurance: '💛 Walang timer. Walang talo. Puwedeng humingi ng tulong o magpahinga.',
+    backTrail: '← Bumalik sa aking landas', chooseGame: 'Pumili ng larong lalaruin.',
+    finishTitle: 'Nagawa mo! Mahusay ang pagsisikap mo!', supportQuestion: 'Para sa nakatatanda: paano niya natapos ang gawain?',
+    independent: 'Nang mag-isa', independentSub: 'Walang tulong mula sa nakatatanda', hint: 'May kaunting tulong', hintSub: 'May pahiwatig o paalala', together: 'Sabay nating ginawa', togetherSub: 'Magkatulong na ginawa', skipSupport: 'Laktawan muna',
+    reviewTitle: 'Tapos na ang misyon!', continuePath: 'Susunod na misyon ➜', backTrailButton: 'Bumalik sa aking landas',
+    teacherEyebrow: 'GABAY NG SPED TEACHER', teacherTitle: 'Piliin kung saan magsisimula', teacherIntro: 'Tanungin ang SPED teacher kung anong kasanayan ang unang dapat sanayin. Binabago lamang nito ang practice path; hindi ito pagsusuri o paglalagay ng grado.',
+    readStart: 'Simula sa pagbasa', puzzleStart: 'Simula sa palaisipan', numberStart: 'Simula sa numero', notesLabel: 'Paalala / layunin ng guro (opsyonal)', notesPlaceholder: 'Halimbawa: pagsasanay sa tunog /m/ at /s/, pagbilang hanggang 5, paghingi ng tulong...', saveTeacher: 'I-save ang learning settings',
+    observationEyebrow: 'MGA NAOBSERBAHAN SA PAGKATUTO', observationTitle: 'Mga kasanayang nasanay', observationText: 'Mga tala ng pagsasanay sa device na ito. Gamitin ito sa pakikipag-usap sa kanyang guro.',
+    videoNow: 'KASALUKUYANG PINAPANOOD SA DRAGON ACADEMY', videoClose: '✕ Isara', videoNote: '📶 Kailangan ng Wi-Fi para mapanood ang video rito. May ilang publisher na hindi pumapayag sa embedded playback. Isara kapag tapos na.',
+    videoSupervision: 'Magpatulong sa nakatatanda sa pagpili ng video at manatili siyang malapit. Dito mismo sa website magpe-play ang video.',
+    breakText: 'Magpahinga muna at manood ng opisyal na trailer kasama ang nakatatanda.'
+  }
+};
+
+function applyAdventureLanguage() {
+  const x = adventureText[language];
+  const set = (id, value) => { const el = $(id); if (el) el.textContent = value; };
+  const setText = (selector, value) => { const el = document.querySelector(selector); if (el) el.textContent = value; };
+  setText('.trail-heading .eyebrow', x.trailEyebrow);
+  set('pathsTitle', x.trailTitle); set('pathIntro', x.trailIntro);
+  setText('.trail-map-heading .eyebrow', x.mapEyebrow); setText('.trail-map-heading h3', x.mapTitle); setText('.trail-map-note', x.mapNote);
+  setText('.read-lane .lane-info strong', x.readTitle); setText('.read-lane .lane-info small', x.readSub);
+  setText('.puzzle-lane .lane-info strong', x.puzzleTitle); setText('.puzzle-lane .lane-info small', x.puzzleSub);
+  setText('.number-lane .lane-info strong', x.numberTitle); setText('.number-lane .lane-info small', x.numberSub);
+  setText('.talk-lane .lane-info strong', x.talkTitle); setText('.talk-lane .lane-info small', x.talkSub);
+  setText('.trail-reassurance', x.reassurance);
+  setText('#categoryBackBtn span', x.backTrail); set('categorySubtitle', x.chooseGame);
+  set('finishTitle', x.finishTitle); set('supportQuestion', x.supportQuestion);
+  set('independentLabel', x.independent); set('independentSub', x.independentSub);
+  set('hintLabel', x.hint); set('hintSub', x.hintSub); set('togetherLabel', x.together); set('togetherSub', x.togetherSub);
+  set('skipSupportBtn', x.skipSupport); set('reviewSavedTitle', x.reviewTitle);
+  set('continuePathBtn', x.continuePath); set('backTrailBtn', x.backTrailButton);
+  setText('.teacher-settings > .eyebrow', x.teacherEyebrow); set('teacherSettingsTitle', x.teacherTitle); setText('.teacher-intro', x.teacherIntro);
+  const labels = document.querySelectorAll('.teacher-select-grid label');
+  if (labels[0]) labels[0].childNodes[0].textContent = x.readStart + ' ';
+  if (labels[1]) labels[1].childNodes[0].textContent = x.puzzleStart + ' ';
+  if (labels[2]) labels[2].childNodes[0].textContent = x.numberStart + ' ';
+  setText('.teacher-notes-label', x.notesLabel); $('teacherNotes').placeholder = x.notesPlaceholder; set('saveTeacherSettings', x.saveTeacher);
+  setText('.skill-observations > .eyebrow', x.observationEyebrow); setText('.skill-observations h3', x.observationTitle); setText('.skill-observations > p:not(.eyebrow)', x.observationText);
+  setText('.video-player-heading .tag', x.videoNow); set('closeVideoBtn', x.videoClose); setText('.video-player-note', x.videoNote);
+  const teacherOptions = language === 'fil' ? {
+    teacherReadStart: ['Tunog ng mga titik', 'Unang titik', 'Bumuo ng payak na salita', 'Kahulugan ng salita', 'Maiikling pangungusap'],
+    teacherPuzzleStart: ['Pagtutugma ng larawan', 'Mga pattern'],
+    teacherNumberStart: ['Pagbibilang', 'Payak na pagdaragdag at pagbabawas', 'Mga pattern ng numero']
+  } : {
+    teacherReadStart: ['Letter sounds', 'First letters', 'Build simple words', 'Word meanings', 'Short sentences'],
+    teacherPuzzleStart: ['Picture matching', 'Patterns'],
+    teacherNumberStart: ['Counting', 'Simple addition & subtraction', 'Number patterns']
+  };
+  Object.entries(teacherOptions).forEach(([id, labels]) => {
+    const select = $(id);
+    if (select) Array.from(select.options).forEach((option, index) => { if (labels[index]) option.textContent = labels[index]; });
+  });
+  const videoHeadings = document.querySelectorAll('.video-card h3');
+  if (videoHeadings[0]) videoHeadings[0].textContent = language === 'en' ? 'Alphablocks: Letter sounds' : 'Alphablocks: Mga tunog ng titik';
+  if (videoHeadings[1]) videoHeadings[1].textContent = language === 'en' ? 'Numberblocks: Counting & patterns' : 'Numberblocks: Pagbilang at pattern';
+  if (videoHeadings[2]) videoHeadings[2].textContent = language === 'en' ? 'DepEd TV: Kinder lesson' : 'DepEd TV: Aralin sa Kinder';
+  const watch = document.querySelectorAll('.watch-button');
+  watch.forEach(btn => { if (btn.dataset.videoId === 'KZtbJ_I9IFM') btn.textContent = language === 'en' ? '▶ Watch trailer here' : '▶ Panoorin ang trailer dito'; else btn.textContent = language === 'en' ? '▶ Watch here' : '▶ Panoorin dito'; });
+  setText('.break-card p', x.breakText);
+  setText('.device-note[data-i18n="videoSupervision"]', x.videoSupervision);
+}
+
 let state;
 try { state = JSON.parse(localStorage.getItem('dragonAcademyAccessible') || 'null'); } catch { state = null; }
 if (!state || !Array.isArray(state.done) || typeof state.stars !== 'number') state = { stars: 0, done: [] };
+if (!state.learning || typeof state.learning !== 'object') state.learning = {};
+state.learning.sessions = state.learning.sessions && typeof state.learning.sessions === 'object' ? state.learning.sessions : {};
+state.learning.cursor = Number.isInteger(state.learning.cursor) ? ((state.learning.cursor % learningLaneOrder.length) + learningLaneOrder.length) % learningLaneOrder.length : 0;
+state.learning.startAt = { ...defaultStartingSkills, ...(state.learning.startAt || {}) };
+for (const lane of learningLaneOrder) { if (!learningLanes[lane].includes(state.learning.startAt[lane])) state.learning.startAt[lane] = defaultStartingSkills[lane]; }
+state.learning.notes = typeof state.learning.notes === 'string' ? state.learning.notes : '';
 let language = 'en';
 let currentActivity = null;
+let currentQuestions = [];
 let currentCategory = 'read';
 let currentQuestion = 0;
 let currentCorrect = 0;
+let currentFirstTryCorrect = 0;
+let currentQuestionAttempts = 0;
 let answered = false;
 let installPrompt = null;
 
@@ -115,6 +244,7 @@ function updateProgress() {
   $('rewardTitle').textContent = labels[level];
   $('rewardText').textContent = state.stars >= 48 ? (language === 'en' ? 'You are a legendary learning rider!' : 'Isa ka nang maalamat na learning rider!') : (language === 'en' ? `${12 - withinLevel} more stars to your next badge.` : `${12 - withinLevel} pang bituin para sa susunod na badge.`);
   $('progressText').textContent = language === 'en' ? `${withinLevel} / 12 stars to the next badge` : `${withinLevel} / 12 bituin para sa susunod na badge`;
+  updateLearningPath();
 }
 
 function applyLanguage() {
@@ -132,6 +262,7 @@ function applyLanguage() {
   updateCategoryHeader();
   renderActivityCards();
   updateProgress();
+  applyAdventureLanguage();
   if (currentActivity) renderQuestion();
 }
 
@@ -145,7 +276,6 @@ function selectCategory(category) {
   currentCategory = category;
   updateCategoryHeader();
   renderActivityCards();
-  $('categoryPicker').classList.add('hidden');
   $('activityPicker').classList.remove('hidden');
   $('activityPicker').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -155,7 +285,6 @@ function showAllCategories() {
   currentActivity = null;
   $('playArea').classList.add('hidden');
   $('activityPicker').classList.add('hidden');
-  $('categoryPicker').classList.remove('hidden');
   $('paths').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -183,8 +312,17 @@ function escapeHtml(value) {
 function startActivity(id) {
   currentActivity = activities.find(x => x.id === id);
   if (!currentActivity) return;
+  currentQuestions = [...currentActivity.questions];
+  for (let i = currentQuestions.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [currentQuestions[i], currentQuestions[j]] = [currentQuestions[j], currentQuestions[i]];
+  }
   currentQuestion = 0;
   currentCorrect = 0;
+  currentFirstTryCorrect = 0;
+  $('completionReview').classList.add('hidden');
+  $('reviewSaved').classList.add('hidden');
+  $('quitPuzzleBtn').classList.remove('hidden');
   $('activityPicker').classList.add('hidden');
   $('playArea').classList.remove('hidden');
   $('playArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -196,10 +334,13 @@ function startActivity(id) {
 
 function renderQuestion() {
   if (!currentActivity) return;
-  const question = currentActivity.questions[currentQuestion];
+  const question = currentQuestions[currentQuestion];
   answered = false;
-  $('roundLabel').textContent = t('puzzleCount').replace('{n}', currentQuestion + 1).replace('{total}', currentActivity.questions.length);
-  $('roundProgress').style.width = `${((currentQuestion) / currentActivity.questions.length) * 100}%`;
+  currentQuestionAttempts = 0;
+  $('completionReview').classList.add('hidden');
+  $('reviewSaved').classList.add('hidden');
+  $('roundLabel').textContent = t('puzzleCount').replace('{n}', currentQuestion + 1).replace('{total}', currentQuestions.length);
+  $('roundProgress').style.width = `${((currentQuestion) / currentQuestions.length) * 100}%`;
   $('questionText').textContent = langValue(question.prompt);
   if (question.letter) {
     $('soundHint').classList.remove('hidden');
@@ -227,7 +368,7 @@ function renderQuestion() {
   $('feedback').textContent = t('pickOrType');
   $('feedback').className = 'feedback';
   $('nextPuzzleBtn').classList.add('hidden');
-  $('nextPuzzleBtn').textContent = currentQuestion === currentActivity.questions.length - 1 ? (language === 'en' ? 'Finish →' : 'Tapusin →') : t('nextPuzzle');
+  $('nextPuzzleBtn').textContent = currentQuestion === currentQuestions.length - 1 ? (language === 'en' ? 'Finish →' : 'Tapusin →') : t('nextPuzzle');
 }
 
 function normalize(value) {
@@ -236,7 +377,8 @@ function normalize(value) {
 
 function checkAnswer(value) {
   if (!currentActivity || answered) return;
-  const question = currentActivity.questions[currentQuestion];
+  const question = currentQuestions[currentQuestion];
+  currentQuestionAttempts += 1;
   const normalized = normalize(value);
   const answerSymbol = question.answerByLanguage?.[language] || question.answer;
   const valid = [answerSymbol, ...(question.accepted || [])].some(answer => normalize(answer) === normalized);
@@ -247,6 +389,7 @@ function checkAnswer(value) {
   }
   answered = true;
   currentCorrect += 1;
+  if (currentQuestionAttempts === 1) currentFirstTryCorrect += 1;
   $('feedback').textContent = t('correct');
   $('feedback').className = 'feedback correct-feedback';
   $('answerGrid').querySelectorAll('button').forEach(btn => {
@@ -256,31 +399,207 @@ function checkAnswer(value) {
   $('typedAnswer').disabled = true;
   $('typeAnswerForm').querySelector('button').disabled = true;
   $('nextPuzzleBtn').classList.remove('hidden');
-  $('roundProgress').style.width = `${(currentQuestion + 1) / currentActivity.questions.length * 100}%`;
+  $('roundProgress').style.width = `${(currentQuestion + 1) / currentQuestions.length * 100}%`;
 }
 
 function advancePuzzle() {
   if (!answered) return;
-  if (currentQuestion < currentActivity.questions.length - 1) {
+  if (currentQuestion < currentQuestions.length - 1) {
     currentQuestion += 1;
     renderQuestion();
     $('questionText').scrollIntoView({ behavior: 'smooth', block: 'center' });
     return;
   }
-  const firstCompletion = !state.done.includes(currentActivity.id);
-  if (firstCompletion) {
-    state.done.push(currentActivity.id);
-    state.stars += 3;
-    saveProgress();
-    $('feedback').textContent = t('puzzleComplete');
-  } else {
-    $('feedback').textContent = t('practicedAgain');
-  }
   $('nextPuzzleBtn').classList.add('hidden');
-  $('roundLabel').textContent = language === 'en' ? 'Finished!' : 'Natapos na!';
-  $('activityGrid').classList.add('highlight-done');
+  $('quitPuzzleBtn').classList.add('hidden');
+  $('completionReview').classList.remove('hidden');
+  $('reviewSaved').classList.add('hidden');
+  $('finishTitle').textContent = language === 'en' ? 'You did it! Great effort!' : 'Nagawa mo! Mahusay ang pagsisikap mo!';
+  $('supportQuestion').textContent = language === 'en'
+    ? 'Grown-up: how did he complete this activity?'
+    : 'Para sa nakatatanda: paano niya natapos ang gawain?';
+  $('completionReview').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  $('supportQuestion').focus?.();
+}
+
+function laneActivities(lane) {
+  const all = learningLanes[lane] || [];
+  const startId = state.learning.startAt[lane] || defaultStartingSkills[lane];
+  const startIndex = Math.max(0, all.indexOf(startId));
+  return all.slice(startIndex);
+}
+
+function getLaneTarget(lane) {
+  const items = laneActivities(lane);
+  return items.find(id => (state.learning.sessions[id]?.independent || 0) < 2) || null;
+}
+
+function getRecommendedMission() {
+  for (let offset = 0; offset < learningLaneOrder.length; offset += 1) {
+    const laneIndex = (state.learning.cursor + offset) % learningLaneOrder.length;
+    const lane = learningLaneOrder[laneIndex];
+    const id = getLaneTarget(lane);
+    if (id) return { lane, laneIndex, id, activity: activities.find(item => item.id === id) };
+  }
+  return null;
+}
+
+function updateLearningPath() {
+  if (!$('missionTitle')) return;
+  const copy = missionCopy[language];
+  const recommendation = getRecommendedMission();
+  const lanes = [
+    { key: 'read', element: 'laneReadProgress' },
+    { key: 'puzzles', element: 'lanePuzzleProgress' },
+    { key: 'numbers', element: 'laneNumberProgress' }
+  ];
+
+  lanes.forEach(({ key, element }) => {
+    const target = getLaneTarget(key);
+    const list = laneActivities(key);
+    const masteredCount = list.filter(id => (state.learning.sessions[id]?.independent || 0) >= 2).length;
+    const currentStat = target ? (state.learning.sessions[target]?.independent || 0) : 0;
+    const label = !target ? copy.laneMastered : (currentStat ? copy.laneProgress.replace('{n}', currentStat) : copy.laneStart);
+    $(element).textContent = label;
+    const button = document.querySelector(`[data-category="${key}"]`);
+    if (button) button.dataset.mastered = String(masteredCount);
+  });
+
+  if (!recommendation) {
+    $('missionStep').textContent = copy.mission;
+    $('missionTitle').textContent = language === 'en' ? 'You explored every first trail!' : 'Natuklasan mo ang lahat ng unang landas!';
+    $('missionDescription').textContent = copy.mastered;
+    $('missionLevel').textContent = '🏅 ' + (language === 'en' ? 'Choose any island' : 'Pumili ng kahit anong isla');
+    $('startRecommended').textContent = language === 'en' ? 'Choose an island ➜' : 'Pumili ng isla ➜';
+    $('startRecommended').dataset.noMission = 'true';
+  } else {
+    const laneList = laneActivities(recommendation.lane);
+    const stageIndex = laneList.indexOf(recommendation.id);
+    const session = state.learning.sessions[recommendation.id] || {};
+    const independent = session.independent || 0;
+    const title = langValue(recommendation.activity.title);
+    const description = langValue(recommendation.activity.description);
+    const laneTitle = copy[recommendation.lane][0];
+    $('missionStep').textContent = `${stageIndex === 0 ? copy.first : copy.step} • ${copy.mission} ${stageIndex + 1}`;
+    $('missionTitle').textContent = title;
+    $('missionDescription').textContent = description;
+    $('missionLevel').textContent = independent === 0 ? copy[recommendation.lane][2] : `${copy[recommendation.lane][3]} • ${independent}/2 ${language === 'en' ? 'independent tries' : 'pagsubok nang mag-isa'}`;
+    $('startRecommended').textContent = language === 'en' ? 'Start this mission ➜' : 'Simulan ang misyon ➜';
+    $('startRecommended').dataset.noMission = 'false';
+    $('startRecommended').dataset.lane = recommendation.lane;
+    $('startRecommended').dataset.activity = recommendation.id;
+  }
+  renderObservationRows();
+}
+
+function startRecommendedMission() {
+  const recommendation = getRecommendedMission();
+  if (!recommendation) {
+    selectCategory('read');
+    return;
+  }
+  currentCategory = recommendation.lane;
+  updateCategoryHeader();
   renderActivityCards();
-  $('backToActivities').focus();
+  startActivity(recommendation.id);
+}
+
+function saveActivityReview(support) {
+  if (!currentActivity) return;
+  const id = currentActivity.id;
+  const session = state.learning.sessions[id] || { independent: 0, supported: 0, together: 0, skipped: 0, total: 0 };
+  session.total = (session.total || 0) + 1;
+  session.lastAccuracy = Math.round((currentCorrect / currentQuestions.length) * 100);
+  session.lastFirstTry = Math.round((currentFirstTryCorrect / currentQuestions.length) * 100);
+  session.lastSupport = support;
+  if (support === 'independent') session.independent = (session.independent || 0) + 1;
+  else if (support === 'hint') session.supported = (session.supported || 0) + 1;
+  else if (support === 'together') session.together = (session.together || 0) + 1;
+  else session.skipped = (session.skipped || 0) + 1;
+  state.learning.sessions[id] = session;
+
+  if (!state.done.includes(id)) {
+    state.done.push(id);
+    state.stars += 3;
+  }
+  const lane = learningLaneOrder.find(key => learningLanes[key].includes(id));
+  if (lane) {
+    const index = learningLaneOrder.indexOf(lane);
+    state.learning.cursor = (index + 1) % learningLaneOrder.length;
+  }
+  saveProgress();
+  renderActivityCards();
+  $('completionReview').classList.add('hidden');
+  $('reviewSaved').classList.remove('hidden');
+  $('reviewSavedTitle').textContent = language === 'en' ? 'Mission complete!' : 'Tapos na ang misyon!';
+  const messages = {
+    independent: copyMessage('bySelf'),
+    hint: copyMessage('withHint'),
+    together: copyMessage('together'),
+    skipped: copyMessage('skipped')
+  };
+  $('reviewSavedText').textContent = `${messages[support] || messages.skipped} ${support === 'independent' && session.independent >= 2 ? (language === 'en' ? 'The next step is ready!' : 'Handa na ang susunod na hakbang!') : support === 'independent' ? copyMessage('independent') : copyMessage('supported')}`;
+  $('continuePathBtn').textContent = language === 'en' ? 'Next mission ➜' : 'Susunod na misyon ➜';
+  $('backTrailBtn').textContent = language === 'en' ? 'Back to my trail' : 'Bumalik sa aking landas';
+  $('reviewSaved').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function copyMessage(key) { return missionCopy[language][key]; }
+
+function renderObservationRows() {
+  const target = $('observationRows');
+  if (!target) return;
+  const labels = language === 'en'
+    ? { read: 'Reading & sounds', puzzles: 'Thinking puzzles', numbers: 'Number skills' }
+    : { read: 'Pagbasa at tunog', puzzles: 'Mga palaisipan', numbers: 'Mga numero' };
+  target.innerHTML = learningLaneOrder.map(lane => {
+    const active = getLaneTarget(lane);
+    const list = laneActivities(lane);
+    const current = active || list[list.length - 1];
+    const session = state.learning.sessions[current] || {};
+    const independent = session.independent || 0;
+    const supported = (session.supported || 0) + (session.together || 0);
+    const status = active
+      ? (independent ? missionCopy[language].obsIndependent.replace('{n}', independent) : (supported ? missionCopy[language].obsHelp.replace('{n}', supported) : missionCopy[language].laneStart))
+      : missionCopy[language].obsReady;
+    const metric = session.lastFirstTry !== undefined
+      ? (language === 'en' ? `Last first-try accuracy: ${session.lastFirstTry}%` : `Tamang sagot sa unang subok: ${session.lastFirstTry}%`)
+      : '';
+    return `<div class="observation-row"><span class="observation-icon">${lane === 'read' ? '🔤' : lane === 'puzzles' ? '🧩' : '🔢'}</span><div><strong>${labels[lane]}</strong><small>${status}${metric ? ` • ${metric}` : ''}</small></div><span class="observation-count">${independent}/2</span></div>`;
+  }).join('');
+}
+
+function loadTeacherSettings() {
+  $('teacherReadStart').value = state.learning.startAt.read || 'sounds';
+  $('teacherPuzzleStart').value = state.learning.startAt.puzzles || 'picture';
+  $('teacherNumberStart').value = state.learning.startAt.numbers || 'counting';
+  $('teacherNotes').value = state.learning.notes || '';
+}
+
+function saveTeacherSettings() {
+  state.learning.startAt = {
+    read: $('teacherReadStart').value,
+    puzzles: $('teacherPuzzleStart').value,
+    numbers: $('teacherNumberStart').value
+  };
+  state.learning.notes = $('teacherNotes').value.trim();
+  state.learning.cursor = 0;
+  saveProgress();
+  $('teacherSaveMessage').textContent = missionCopy[language].teacherSaved;
+}
+
+function openVideo(id, title) {
+  const player = $('videoPlayer');
+  const frame = $('videoFrame');
+  $('videoPlayerTitle').textContent = title;
+  frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0`;
+  player.classList.remove('hidden');
+  player.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function closeVideo() {
+  $('videoFrame').src = '';
+  $('videoPlayer').classList.add('hidden');
 }
 
 function speakText(text, selectedLanguage = language) {
@@ -301,7 +620,7 @@ function readPrompt() {
 }
 function hearLetterSound() {
   if (!currentActivity) return;
-  const question = currentActivity.questions[currentQuestion];
+  const question = currentQuestions[currentQuestion];
   if (!question?.letter) return;
   const sound = langValue(question.soundCue);
   const text = language === 'en'
@@ -311,7 +630,7 @@ function hearLetterSound() {
 }
 function hearExampleWord() {
   if (!currentActivity) return;
-  const question = currentActivity.questions[currentQuestion];
+  const question = currentQuestions[currentQuestion];
   if (!question?.letter) return;
   speakText(langValue(question.word));
 }
@@ -325,7 +644,8 @@ function closePuzzle(message) {
 }
 
 // UI events
-$('startBtn').addEventListener('click', () => { selectCategory('read'); startActivity('sounds'); });
+$('startBtn').addEventListener('click', startRecommendedMission);
+$('startRecommended').addEventListener('click', startRecommendedMission);
 document.querySelectorAll('[data-category]').forEach(btn => btn.addEventListener('click', () => selectCategory(btn.dataset.category)));
 $('categoryBackBtn').addEventListener('click', showAllCategories);
 document.querySelectorAll('[data-scroll]').forEach(btn => btn.addEventListener('click', () => $(btn.dataset.scroll).scrollIntoView({behavior:'smooth'})));
@@ -339,9 +659,31 @@ $('hearExampleWordBtn').addEventListener('click', hearExampleWord);
 $('stopVoiceBtn').addEventListener('click', stopVoice);
 $('typeAnswerForm').addEventListener('submit', event => { event.preventDefault(); checkAnswer($('typedAnswer').value); });
 $('resetProgress').addEventListener('click', () => {
-  const promptText = language === 'en' ? 'Reset all stars and completed puzzles on this device?' : 'I-reset ang lahat ng bituin at natapos na palaisipan sa device na ito?';
-  if (window.confirm(promptText)) { state = {stars:0,done:[]}; saveProgress(); renderActivityCards(); }
+  const promptText = language === 'en' ? 'Reset all stars, observations and learning progress on this device?' : 'I-reset ang lahat ng bituin, obserbasyon at progreso sa device na ito?';
+  if (window.confirm(promptText)) {
+    state = { stars: 0, done: [], learning: { sessions: {}, cursor: 0, startAt: { ...defaultStartingSkills }, notes: '' } };
+    saveProgress();
+    loadTeacherSettings();
+    renderActivityCards();
+  }
 });
+
+document.querySelectorAll('[data-support]').forEach(btn => btn.addEventListener('click', () => saveActivityReview(btn.dataset.support)));
+$('skipSupportBtn').addEventListener('click', () => saveActivityReview('skipped'));
+$('continuePathBtn').addEventListener('click', () => {
+  $('playArea').classList.add('hidden');
+  startRecommendedMission();
+});
+$('backTrailBtn').addEventListener('click', () => {
+  $('playArea').classList.add('hidden');
+  $('paths').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+$('saveTeacherSettings').addEventListener('click', saveTeacherSettings);
+document.querySelectorAll('[data-video-id]').forEach(btn => btn.addEventListener('click', () => {
+  const title = language === 'fil' ? (btn.dataset.titleFil || btn.dataset.titleEn) : btn.dataset.titleEn;
+  openVideo(btn.dataset.videoId, title);
+}));
+$('closeVideoBtn').addEventListener('click', closeVideo);
 
 window.addEventListener('beforeinstallprompt', event => {
   event.preventDefault();
@@ -355,6 +697,7 @@ $('installBtn').addEventListener('click', async () => {
   installPrompt = null;
   $('installBtn').classList.add('hidden');
 });
-window.addEventListener('pagehide', stopVoice);
+window.addEventListener('pagehide', () => { stopVoice(); closeVideo(); });
 
+loadTeacherSettings();
 applyLanguage();
