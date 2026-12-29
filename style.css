@@ -5,3 +5,18 @@
 @media(max-width:420px){.activity-grid,.video-grid,.grownup-grid{grid-template-columns:1fr}.activity-card{min-height:195px}.header-tools{width:100%;justify-content:space-between}.hero-actions{flex-direction:column}.hero-actions .button{width:100%}.answer-grid{gap:7px}.answer-option{padding:9px 4px;font-size:12px}.visual-prompt{letter-spacing:0}.progress-card{grid-template-columns:1fr}.reset-button{justify-self:start}.break-card{align-items:flex-start}.play-header h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media print{.topbar,.main-nav,.hero-actions,.assist-row,.play-actions,.type-answer-form,.video-grid,.grownups-section,footer{display:none!important}body{background:white}.hero{background:white;color:black;padding:0;min-height:0}.hero-copy>p{color:black}.hero-art{display:none}main{padding:0}.section-block{margin:15px 0}}
+
+/* Original Kian & Tavi companion artwork */
+.hero-art{margin:0;align-self:stretch;min-width:0;min-height:270px;height:100%;position:relative;display:flex;align-items:center;justify-content:center;padding:0 0 38px 12px}
+.companions-image{display:block;width:100%;height:100%;max-height:300px;min-height:240px;object-fit:cover;object-position:center 46%;border-radius:22px;border:3px solid #ffffff35;box-shadow:0 14px 34px #061b2b55}
+.companion-caption{position:absolute;bottom:0;left:20px;right:8px;display:flex;flex-direction:column;gap:1px;padding:9px 14px;border-radius:12px;background:#0c2638dd;color:#fff;backdrop-filter:blur(8px);text-align:left}
+.companion-caption strong{font-size:15px;color:#ffdc8a}.companion-caption span{font-size:11px;color:#dceaf0}
+.phonics-board{display:flex;align-items:center;justify-content:center;gap:clamp(20px,5vw,48px);width:min(100%,500px);margin:0 auto;padding:14px 18px;background:linear-gradient(135deg,#f3f9fb,#fff8e8);border:1px solid #dce9ec;border-radius:18px}
+.phonics-letter{font-size:clamp(66px,12vw,104px);line-height:1;font-weight:1000;color:#236b79;text-shadow:2px 3px 0 #c9e7e2}
+.phonics-letter span{display:block;font-size:.55em;color:#e49b4a;text-shadow:none}
+.phonics-sample{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:110px}
+.phonics-sample span{font-size:clamp(48px,9vw,76px);line-height:1.1}
+.phonics-sample strong{font-size:clamp(18px,4vw,24px);color:#314c60;text-transform:capitalize}
+.sound-hint{font-size:12px;color:#637b89;margin:2px auto 13px;max-width:560px}
+@media(max-width:920px){.hero-art{padding-left:0}.companions-image{max-height:270px}.companion-caption{left:8px;right:8px}}
+@media(max-width:680px){.hero-art{min-height:210px;height:auto;padding:0 0 39px}.companions-image{height:220px;min-height:220px;max-height:220px;object-position:center 44%}.companion-caption{left:8px;right:8px}.phonics-board{gap:20px;padding:12px}.phonics-sample{min-width:90px}}

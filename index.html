@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10243b">
-  <meta name="description" content="A calm, bilingual dragon adventure with reading, number and picture puzzles for young learners.">
+  <meta name="description" content="A calm, bilingual dragon adventure with letter sounds, reading, number and picture puzzles for young learners.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="dragon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -30,20 +30,19 @@
   <main id="main">
     <section class="hero" id="home" aria-labelledby="heroTitle">
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="welcome">WELCOME, LITTLE RIDER!</p>
+        <p class="eyebrow" data-i18n="welcome">WELCOME TO THE SKY ISLAND!</p>
         <h1 id="heroTitle" data-i18n="heroTitle">A little learning.<br><em>A big adventure.</em></h1>
-        <p data-i18n="heroText">Explore puzzles, words, numbers and stories with your dragon friends.</p>
+        <p data-i18n="heroText">Explore letter sounds, puzzles, words, numbers and stories with Kian and Tavi.</p>
         <div class="hero-actions">
           <button type="button" class="button primary" id="startBtn" data-i18n="startBtn">Start a puzzle <span aria-hidden="true">➜</span></button>
           <button type="button" class="button secondary" data-scroll="activities" data-i18n="browseBtn">Choose an activity</button>
         </div>
         <p class="hero-note" data-i18n="heroNote">You can tap, type, or ask a grown-up to help. Speaking is optional.</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="moon"></div><div class="stars">✦　✧　✦</div>
-        <div class="dragon-scene"><span class="little-viking">🧑‍🚀</span><span class="night-dragon">🐲</span></div>
-        <div class="island-label">BERK ADVENTURE ISLAND</div>
-      </div>
+      <figure class="hero-art">
+        <img class="companions-image" src="companions.jpg" alt="Kian, a young sky island explorer, sitting beside Tavi, his friendly turquoise dragon with purple fins and orange horns.">
+        <figcaption class="companion-caption"><strong>Meet Kian &amp; Tavi!</strong><span>Your thinking and puzzle-solving buddies.</span></figcaption>
+      </figure>
     </section>
 
     <section class="progress-row" aria-label="Learning progress">
@@ -74,8 +73,11 @@
         <div class="round-progress" aria-label="Puzzle progress"><span id="roundProgress"></span></div>
         <p class="question-text" id="questionText"></p>
         <div class="visual-prompt" id="visualPrompt" aria-live="polite"></div>
+        <p class="sound-hint hidden" id="soundHint">The spoken letter sound is an audio guide. Repeat it slowly together if that helps.</p>
         <div class="assist-row">
           <button type="button" class="assist-button" id="readPromptBtn">🔊 <span data-i18n="readIt">Read it to me</span></button>
+          <button type="button" class="assist-button hidden" id="hearLetterSoundBtn">🔤 Hear letter sound</button>
+          <button type="button" class="assist-button hidden" id="hearExampleWordBtn">🗣️ Hear the word</button>
           <button type="button" class="assist-button" id="stopVoiceBtn">⏹ <span data-i18n="stopVoice">Stop voice</span></button>
         </div>
         <div class="answer-grid" id="answerGrid"></div>
@@ -97,7 +99,7 @@
       </div>
       <p class="device-note" data-i18n="videoSupervision">Video links open external sites. A grown-up should choose the video and stay nearby because those sites may show other recommendations.</p>
       <div class="offline-note"><span>💾</span><div><strong data-i18n="offlineTitle">What works offline?</strong><p data-i18n="offlineText">After the website loads once, activities and saved progress can work offline on that device. Videos still need Wi-Fi unless the video service provides an official offline option.</p></div></div>
-      <div class="break-card"><div class="break-emoji">🎬</div><div><span class="tag" data-i18n="breakTag">BREAK TIME</span><h3 data-i18n="breakTitle">Dragon movie break</h3><p data-i18n="breakText">Take a short rest with a licensed How to Train Your Dragon movie scene featuring Hiccup and Toothless. Ask a grown-up to open it.</p><a href="https://www.youtube.com/watch?v=jFQUE_6Zhn0" target="_blank" rel="noopener noreferrer" data-i18n="officialTrailer">Watch licensed movie scene ↗</a> <span class="tiny-note" data-i18n="copyrightNote">The clip opens on Movieclips; no movie footage is stored here.</span><br><a href="https://www.dreamworks.com/how-to-train-your-dragon" target="_blank" rel="noopener noreferrer">DreamWorks official franchise page ↗</a></div></div>
+      <div class="break-card"><div class="break-emoji">🎬</div><div><span class="tag" data-i18n="breakTag">BREAK TIME</span><h3 data-i18n="breakTitle">Dragon movie break</h3><p data-i18n="breakText">Take a short rest with an official How to Train Your Dragon trailer. Ask a grown-up to open it.</p><a href="https://www.dreamworks.com/how-to-train-your-dragon" target="_blank" rel="noopener noreferrer" data-i18n="officialTrailer">Open official movie page ↗</a> <span class="tiny-note" data-i18n="copyrightNote">Movie footage is not copied into this website. A grown-up can choose an authorized trailer or clip.</span></div></div>
     </section>
 
     <section class="section-block grownups-section" id="grownups" aria-labelledby="grownupsTitle">
@@ -113,7 +115,7 @@
     </section>
   </main>
 
-  <footer><span>🐉</span> Dragon Academy <span class="footer-divider">•</span> <span data-i18n="footerText">Made for curious minds and brave little steps.</span></footer>
+  <footer><span>🐉</span> Dragon Academy <span class="footer-divider">•</span> Kian &amp; Tavi <span class="footer-divider">•</span> <span data-i18n="footerText">Made for curious minds and brave little steps.</span></footer>
   <script src="app.js"></script>
   <script>
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
