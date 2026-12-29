@@ -302,3 +302,36 @@ footer{color:#71817e}
   .teacher-settings,.skill-observations{padding:13px;border-radius:15px}.teacher-settings h3,.skill-observations h3{font-size:18px}.teacher-intro,.skill-observations>p:not(.eyebrow){font-size:12px}.teacher-select-grid{grid-template-columns:1fr;gap:8px}.teacher-select-grid label,.teacher-notes-label{font-size:11px}.teacher-save-message{display:block;margin:7px 0 0}.observation-row{padding:8px}.observation-row strong{font-size:12px}.observation-row small{font-size:10px}
   .progress-card{grid-template-columns:1fr;padding:13px}.reset-button{justify-self:start}
 }
+
+/* V6: small-step activity picker and a parent-controlled friendly voice guide */
+.show-more-games{
+  display:block;width:min(100%,420px);min-height:52px;margin:16px auto 2px;padding:12px 18px;
+  border:2px solid #b9d9cb;border-radius:16px;background:#edf8ef;color:#24564b;
+  font-size:15px;font-weight:1000;cursor:pointer;box-shadow:0 4px 0 #c4ddc9
+}
+.show-more-games:hover{filter:brightness(1.03);transform:translateY(-1px)}
+.voice-settings{
+  margin-top:18px;padding:19px;background:linear-gradient(135deg,#f0f8ff,#fff9e8);
+  border:2px solid #cbddec;border-radius:18px
+}
+.voice-settings h3{font-size:21px;color:#254b58;margin:0 0 5px}
+.voice-settings>.eyebrow{font-size:11px;letter-spacing:1.5px;color:#a36b20;font-weight:1000;margin:0 0 5px}
+.voice-control-grid{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:11px;margin:13px 0}
+.voice-control-grid label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:1000;color:#3c5862}
+.voice-control-grid select{width:100%;min-height:46px;padding:9px 10px;border:1px solid #cbdcd0;border-radius:11px;background:#fff;color:#294553;font-size:14px}
+.voice-test{min-height:46px;margin:0;white-space:nowrap}
+.voice-toggle{display:flex;align-items:center;gap:10px;margin-top:11px;padding:11px 13px;background:#fff;border:1px solid #d9e5e8;border-radius:12px;color:#315263;font-size:13px;font-weight:900}
+.voice-toggle input{width:20px;height:20px;accent-color:#2b796c}
+.voice-note{font-size:12px;line-height:1.5;color:#687b80;margin:10px 0 0}
+@media(max-width:850px){.voice-control-grid{grid-template-columns:1fr 1fr}.voice-test{grid-column:1/-1;width:100%}}
+@media(max-width:620px){
+  .show-more-games{min-height:48px;font-size:13px;margin-top:12px}
+  .voice-settings{padding:13px;border-radius:15px}
+  .voice-settings h3{font-size:18px}
+  .voice-control-grid{grid-template-columns:1fr;gap:9px}
+  .voice-control-grid label{font-size:11px}
+  .voice-control-grid select{font-size:13px}
+  .voice-test{grid-column:auto;width:100%;min-height:47px}
+  .voice-toggle{font-size:11px;align-items:flex-start}
+  .voice-note{font-size:10px}
+}

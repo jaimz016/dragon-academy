@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="dragon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <title>Dragon Academy – Kian &amp; Tavi</title>
+  <title>Dragon Academy V6 – Kian &amp; Tavi</title>
 </head>
 <body>
   <a class="skip-link" href="#paths">Skip to learning choices</a>
@@ -109,6 +109,7 @@
           <div><h3 id="categoryTitle">Read &amp; Sounds</h3><p id="categorySubtitle">Choose a game to play.</p></div>
         </div>
         <div class="activity-grid" id="activityGrid"></div>
+        <button type="button" id="showMoreGamesBtn" class="show-more-games hidden">Show more games</button>
       </div>
     </section>
 
@@ -187,14 +188,30 @@
           <article class="grownup-card"><span>🤝</span><h3 data-i18n="schoolTitle">Connect with his SPED teacher</h3><p data-i18n="schoolText">Ask which letters, sounds, words, number skills, and communication goals he is practising.</p></article>
           <article class="grownup-card"><span>🔒</span><h3 data-i18n="privacyTitle">Private and simple</h3><p data-i18n="privacyText">No account, chat, microphone, or child profile is needed.</p></article>
         </div>
+        <section class="voice-settings" aria-labelledby="voiceSettingsTitle">
+          <p class="eyebrow">TAVI'S VOICE</p>
+          <h3 id="voiceSettingsTitle">Choose a friendly voice</h3>
+          <p class="teacher-intro" id="voiceSettingsText">The voice comes from this device. Try the storyteller style, then choose a voice that sounds clear and pleasant to him.</p>
+          <div class="voice-control-grid">
+            <label for="voiceStyle" id="voiceStyleLabel">Voice style
+              <select id="voiceStyle"><option value="story">Friendly storyteller</option><option value="calm">Calm and clear</option></select>
+            </label>
+            <label for="voiceSelect" id="voiceSelectLabel">Available device voice
+              <select id="voiceSelect"><option value="">Automatic best match</option></select>
+            </label>
+            <button type="button" id="testVoiceBtn" class="save-teacher voice-test">🔊 Try Tavi's voice</button>
+          </div>
+          <label class="voice-toggle"><input type="checkbox" id="voiceCheersToggle" checked> <span id="voiceCheersLabel">Let Tavi cheer after correct answers</span></label>
+          <p class="voice-note" id="voiceAvailabilityNote" role="status">Voice choices depend on the voices installed on this device. A Filipino voice may need to be installed in device settings.</p>
+        </section>
         <section class="teacher-settings" aria-labelledby="teacherSettingsTitle">
           <p class="eyebrow">SPED TEACHER GUIDANCE</p>
           <h3 id="teacherSettingsTitle">Choose his starting point</h3>
           <p class="teacher-intro">Ask his SPED teacher which skill to practise first. These settings only change the practice path; they do not diagnose or grade him.</p>
           <div class="teacher-select-grid">
-            <label>Reading start <select id="teacherReadStart"><option value="sounds">Letter sounds</option><option value="letters">First letters</option><option value="syllables">Build simple words</option><option value="vocabulary">Word meanings</option><option value="sentences">Short sentences</option></select></label>
-            <label>Puzzle start <select id="teacherPuzzleStart"><option value="picture">Picture matching</option><option value="patterns">Patterns</option></select></label>
-            <label>Numbers start <select id="teacherNumberStart"><option value="counting">Counting</option><option value="math">Simple addition & subtraction</option><option value="numberpatterns">Number patterns</option></select></label>
+            <label>Reading start <select id="teacherReadStart"><option value="sounds">Letter sounds</option><option value="letters">First letters</option><option value="vowels">Vowels</option><option value="syllables">Syllables</option><option value="cvc">Blend sounds</option><option value="ending">Ending sounds</option><option value="rhyming">Rhyming words</option><option value="vocabulary">Word meanings</option><option value="sightwords">Sight words</option><option value="sentences">Short sentences</option><option value="story">Short stories</option></select></label>
+            <label>Puzzle start <select id="teacherPuzzleStart"><option value="picture">Picture matching</option><option value="shapes">Shapes</option><option value="oddoneout">Odd one out</option><option value="patterns">Patterns</option><option value="sequence">Sequencing</option></select></label>
+            <label>Numbers start <select id="teacherNumberStart"><option value="counting">Counting</option><option value="numberorder">Number order</option><option value="moreless">More or less</option><option value="math">Addition</option><option value="subtraction">Subtraction</option><option value="placevalue">Tens and ones</option><option value="numberpatterns">Number patterns</option><option value="multiplication">Equal groups</option></select></label>
           </div>
           <label class="teacher-notes-label" for="teacherNotes">Teacher notes / goals (optional)</label>
           <textarea id="teacherNotes" rows="3" maxlength="500" placeholder="Example: practising /m/ and /s/ sounds, counting to 5, asking for help..."></textarea>

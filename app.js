@@ -18,7 +18,11 @@ const activities = [
   { id: 'communication', icon: '💬', category: 'communicationPlay', title: {en:'Everyday choice cards',fil:'Mga pagpipilian sa araw-araw'}, description: {en:'Choose a helpful message for what you need. You do not have to say it aloud.',fil:'Pumili ng mensaheng angkop sa kailangan mo. Hindi kailangang sabihin nang malakas.'}, questions: [
     { prompt:{en:'The puzzle feels hard. What can you choose?',fil:'Nahihirapan ka sa palaisipan. Ano ang maaari mong piliin?'}, visual:'🧩　🤔', options:[['🙋',{en:'Help, please.',fil:'Tulong, pakiusap.'}],['🎈',{en:'I want a balloon.',fil:'Gusto ko ng lobo.'}],['🌧️',{en:'It is raining.',fil:'Umuulan.'}]], answer:'🙋', accepted:['help please','tulong','tulong pakiusap','🙋'] },
     { prompt:{en:'You feel tired. What can you choose?',fil:'Pagod ka na. Ano ang maaari mong piliin?'}, visual:'😴　🌿', options:[['🌿',{en:'I need a break.',fil:'Magpapahinga muna ako.'}],['🏃',{en:'Let us run.',fil:'Takbo tayo.'}],['🎵',{en:'Play music.',fil:'Magpatugtog ng musika.'}]], answer:'🌿', accepted:['break','i need a break','magpapahinga muna ako','pahinga','🌿'] },
-    { prompt:{en:'You did not understand. What can you choose?',fil:'Hindi mo naintindihan. Ano ang maaari mong piliin?'}, visual:'👂　❓', options:[['🔁',{en:'Please say it again.',fil:'Pakiulit po.'}],['🍪',{en:'I want a cookie.',fil:'Gusto ko ng biskwit.'}],['⚽',{en:'Let us play.',fil:'Maglaro tayo.'}]], answer:'🔁', accepted:['repeat','say it again','please say it again','pakiulit','pakiulit po','🔁'] }
+    { prompt:{en:'You did not understand. What can you choose?',fil:'Hindi mo naintindihan. Ano ang maaari mong piliin?'}, visual:'👂　❓', options:[['🔁',{en:'Please say it again.',fil:'Pakiulit po.'}],['🍪',{en:'I want a cookie.',fil:'Gusto ko ng biskwit.'}],['⚽',{en:'Let us play.',fil:'Maglaro tayo.'}]], answer:'🔁', accepted:['repeat','say it again','please say it again','pakiulit','pakiulit po','🔁'] },
+    { prompt:{en:'You are thirsty. What can you choose?',fil:'Nauuhaw ka. Ano ang maaari mong piliin?'}, visual:'🥤　💧', options:[['💧',{en:'I want water.',fil:'Gusto ko ng tubig.'}],['🧸',{en:'I want a toy.',fil:'Gusto ko ng laruan.'}],['📘',{en:'I want a book.',fil:'Gusto ko ng aklat.'}]], answer:'💧', accepted:['water','i want water','tubig','gusto ko ng tubig','💧'] },
+    { prompt:{en:'How are you feeling today?',fil:'Ano ang nararamdaman mo ngayon?'}, visual:'🙂　😟　😴', anyAnswer:true, feedbackByLanguage:{en:'Thanks for sharing how you feel!',fil:'Salamat sa pagbabahagi ng iyong nararamdaman!'}, options:[['🙂',{en:'Happy',fil:'Masaya'}],['😟',{en:'Worried',fil:'Nag-aalala'}],['😴',{en:'Tired',fil:'Pagod'}]], answer:'🙂', accepted:[] },
+    { prompt:{en:'You want to use the toilet. What can you choose?',fil:'Gusto mong gumamit ng banyo. Ano ang maaari mong sabihin?'}, visual:'🚻　🙋', options:[['🚻',{en:'Toilet, please.',fil:'Maaari po bang gumamit ng banyo?'}],['⚽',{en:'Let us play.',fil:'Maglaro tayo.'}],['🍎',{en:'I want an apple.',fil:'Gusto ko ng mansanas.'}]], answer:'🚻', accepted:['toilet please','toilet','banyo','🚻'] },
+    { prompt:{en:'Someone gives you something. What can you say?',fil:'May nagbigay sa iyo ng isang bagay. Ano ang maaari mong sabihin?'}, visual:'🎁　💛', options:[['🙏',{en:'Thank you!',fil:'Salamat po!'}],['🙅',{en:'No!',fil:'Ayoko!'}],['😴',{en:'I am sleepy.',fil:'Inaantok ako.'}]], answer:'🙏', accepted:['thank you','salamat','salamat po','🙏'] }
   ]},
   { id: 'picture', icon: '🖼️', category: 'startHere', title: {en:'Picture detective',fil:'Tagahanap ng larawan'}, description: {en:'Look at the pictures and choose the one that fits.',fil:'Tingnan ang mga larawan at piliin ang tamang sagot.'}, questions: [
     { prompt:{en:'Which one is a cat?',fil:'Alin dito ang pusa?'}, visual:'🐾', options:[['🐶',{en:'Dog',fil:'Aso'}],['🐱',{en:'Cat',fil:'Pusa'}],['🐟',{en:'Fish',fil:'Isda'}]], answer:'🐱', accepted:['cat','pusa','🐱'] },
@@ -70,13 +74,80 @@ const activities = [
     { prompt:{en:'What number comes next?',fil:'Anong numero ang kasunod?'}, visual:'5　　10　　15　　?', options:[['18','18'],['20','20'],['25','25']], answer:'20', accepted:['20','twenty','dalawampu'] },
     { prompt:{en:'What number comes next?',fil:'Anong numero ang kasunod?'}, visual:'12　　10　　8　　?', options:[['5','5'],['6','6'],['7','7']], answer:'6', accepted:['6','six','anim'] }
   ]}
+
+  ,{ id: 'vowels', icon: '🅰️', category: 'wordPlay', title: {en:'Vowel sound garden',fil:'Hardin ng mga patinig'}, description: {en:'Find the vowel at the beginning of a familiar word.',fil:'Hanapin ang patinig sa simula ng pamilyar na salita.'}, questions: [
+    { letter:'A', phonemeLabel:{en:'a',fil:'a'}, soundCue:{en:'ah',fil:'ah'}, word:{en:'apple',fil:'araw'}, sampleEmoji:{en:'🍎',fil:'☀️'}, prompt:{en:'Which picture begins with the A sound?',fil:'Aling larawan ang nagsisimula sa tunog na A?'}, answer:'🍎', answerByLanguage:{en:'🍎',fil:'☀️'}, accepted:['apple','araw','🍎','☀️'], optionsByLanguage:{en:[['🍎','Apple'],['🐟','Fish'],['🥭','Mango']],fil:[['☀️','Araw'],['🐟','Isda'],['🥭','Mangga']]} },
+    { letter:'E', phonemeLabel:{en:'e',fil:'e'}, soundCue:{en:'eh',fil:'eh'}, word:{en:'egg',fil:'elepante'}, sampleEmoji:{en:'🥚',fil:'🐘'}, prompt:{en:'Which picture begins with the E sound?',fil:'Aling larawan ang nagsisimula sa tunog na E?'}, answer:'🥚', answerByLanguage:{en:'🥚',fil:'🐘'}, accepted:['egg','elepante','🥚','🐘'], optionsByLanguage:{en:[['🥚','Egg'],['☀️','Sun'],['🐶','Dog']],fil:[['🐘','Elepante'],['☀️','Araw'],['🐶','Aso']]} },
+    { letter:'I', phonemeLabel:{en:'i',fil:'i'}, soundCue:{en:'ih',fil:'ih'}, word:{en:'insect',fil:'isda'}, sampleEmoji:{en:'🐞',fil:'🐟'}, prompt:{en:'Which picture begins with the I sound?',fil:'Aling larawan ang nagsisimula sa tunog na I?'}, answer:'🐞', answerByLanguage:{en:'🐞',fil:'🐟'}, accepted:['insect','isda','🐞','🐟'], optionsByLanguage:{en:[['🐞','Insect'],['🍌','Banana'],['🐱','Cat']],fil:[['🐟','Isda'],['🐘','Elepante'],['☀️','Araw']]} }
+  ]},
+  { id: 'cvc', icon: '🧱', category: 'wordPlay', title: {en:'Sound-it-out builder',fil:'Buuin sa tunog'}, description: {en:'Put three sounds together to read a short word.',fil:'Pagsamahin ang mga tunog upang mabasa ang maikling salita.'}, questions: [
+    { prompt:{en:'Blend the sounds: C – A – T',fil:'Pagsamahin ang mga tunog sa English: C – A – T'}, visual:'C  +  A  +  T  =  ?', options:[['🐱','CAT'],['🐶','DOG'],['☀️','SUN']], answer:'🐱', accepted:['cat','🐱'] },
+    { prompt:{en:'Blend the sounds: S – U – N',fil:'Pagsamahin ang mga tunog sa English: S – U – N'}, visual:'S  +  U  +  N  =  ?', options:[['🌙','MOON'],['☀️','SUN'],['⭐','STAR']], answer:'☀️', accepted:['sun','☀️'] },
+    { prompt:{en:'Blend the sounds: P – E – N',fil:'Pagsamahin ang mga tunog sa English: P – E – N'}, visual:'P  +  E  +  N  =  ?', options:[['✏️','PEN'],['📘','BOOK'],['🪑','CHAIR']], answer:'✏️', accepted:['pen','✏️'] }
+  ]},
+  { id: 'ending', icon: '🔚', category: 'wordPlay', title: {en:'Last sound finder',fil:'Hanap-huling-tunog'}, description: {en:'Listen for the sound at the end of a word.',fil:'Pakinggan ang tunog sa hulihan ng salita.'}, questions: [
+    { prompt:{en:'What letter sound do you hear at the end of CAT?',fil:'Anong tunog ang maririnig sa hulihan ng CAT?'}, visual:'🐱  C A _', options:[['T','T'],['M','M'],['S','S']], answer:'T', accepted:['t'] },
+    { prompt:{en:'What letter sound do you hear at the end of SUN?',fil:'Anong tunog ang maririnig sa hulihan ng SUN?'}, visual:'☀️  S U _', options:[['N','N'],['B','B'],['A','A']], answer:'N', accepted:['n'] },
+    { prompt:{en:'What letter sound do you hear at the end of BUS?',fil:'Anong tunog ang maririnig sa hulihan ng BUS?'}, visual:'🚌  B U _', options:[['S','S'],['T','T'],['P','P']], answer:'S', accepted:['s'] }
+  ]},
+  { id: 'rhyming', icon: '🎵', category: 'wordPlay', title: {en:'Rhyme time',fil:'Magkatunog na salita'}, description: {en:'Find words that have the same ending sound.',fil:'Hanapin ang mga salitang magkapareho ang tunog sa hulihan.'}, questions: [
+    { prompt:{en:'Which word rhymes with CAT?',fil:'Aling salita ang ka-rima ng CAT?'}, visual:'🐱  CAT', options:[['HAT','HAT'],['SUN','SUN'],['DOG','DOG']], answer:'HAT', accepted:['hat'] },
+    { prompt:{en:'Which word rhymes with BATA?',fil:'Aling salita ang ka-rima ng BATA?'}, visual:'🧒  BATA', options:[['MATA','MATA'],['PUSA','PUSA'],['LAPIS','LAPIS']], answer:'MATA', accepted:['mata'] },
+    { prompt:{en:'Which word rhymes with CAKE?',fil:'Aling salita ang ka-rima ng CAKE?'}, visual:'🎂  CAKE', options:[['LAKE','LAKE'],['BALL','BALL'],['FISH','FISH']], answer:'LAKE', accepted:['lake'] }
+  ]},
+  { id: 'sightwords', icon: '👀', category: 'wordPlay', title: {en:'Word spotter',fil:'Tagahanap ng salita'}, description: {en:'Find a familiar word by looking carefully.',fil:'Hanapin ang pamilyar na salita sa pamamagitan ng maingat na pagtingin.'}, questions: [
+    { prompt:{en:'Find the word THE.',fil:'Hanapin ang salitang ANG.'}, visual:'👀  FIND IT!', optionsByLanguage:{en:[['THE','THE'],['AND','AND'],['YOU','YOU']],fil:[['ANG','ANG'],['AKO','AKO'],['MAY','MAY']]}, answerByLanguage:{en:'THE',fil:'ANG'}, answer:'THE', accepted:['the','ang'] },
+    { prompt:{en:'Find the word AND.',fil:'Hanapin ang salitang AKO.'}, visual:'👀  FIND IT!', optionsByLanguage:{en:[['MY','MY'],['AND','AND'],['IS','IS']],fil:[['MAY','MAY'],['AKO','AKO'],['ITO','ITO']]}, answerByLanguage:{en:'AND',fil:'AKO'}, answer:'AND', accepted:['and','ako'] },
+    { prompt:{en:'Find the word YOU.',fil:'Hanapin ang salitang ITO.'}, visual:'👀  FIND IT!', optionsByLanguage:{en:[['YOU','YOU'],['CAN','CAN'],['GO','GO']],fil:[['ITO','ITO'],['AKO','AKO'],['ANG','ANG']]}, answerByLanguage:{en:'YOU',fil:'ITO'}, answer:'YOU', accepted:['you','ito'] }
+  ]},
+  { id: 'shapes', icon: '🔺', category: 'thinkingPuzzles', title: {en:'Shape island',fil:'Isla ng mga hugis'}, description: {en:'Recognize circles, squares and triangles.',fil:'Kilalanin ang bilog, parisukat at tatsulok.'}, questions: [
+    { prompt:{en:'Find the circle.',fil:'Hanapin ang bilog.'}, visual:'⚪  ◻️  🔺', options:[['⚪',{en:'Circle',fil:'Bilog'}],['◻️',{en:'Square',fil:'Parisukat'}],['🔺',{en:'Triangle',fil:'Tatsulok'}]], answer:'⚪', accepted:['circle','bilog','⚪'] },
+    { prompt:{en:'Find the triangle.',fil:'Hanapin ang tatsulok.'}, visual:'⚪  ◻️  🔺', options:[['◻️',{en:'Square',fil:'Parisukat'}],['🔺',{en:'Triangle',fil:'Tatsulok'}],['⚪',{en:'Circle',fil:'Bilog'}]], answer:'🔺', accepted:['triangle','tatsulok','🔺'] },
+    { prompt:{en:'Which shape has four equal sides?',fil:'Aling hugis ang may apat na magkakapantay na gilid?'}, visual:'◻️  🔺  ⚪', options:[['◻️',{en:'Square',fil:'Parisukat'}],['⚪',{en:'Circle',fil:'Bilog'}],['🔺',{en:'Triangle',fil:'Tatsulok'}]], answer:'◻️', accepted:['square','parisukat','◻️'] }
+  ]},
+  { id: 'oddoneout', icon: '🕵️', category: 'thinkingPuzzles', title: {en:'Odd one out',fil:'Alin ang naiiba?'}, description: {en:'Find the picture that does not belong.',fil:'Hanapin ang larawang hindi kabilang.'}, questions: [
+    { prompt:{en:'Two are animals. Which one is not an animal?',fil:'Dalawa ay hayop. Alin ang hindi hayop?'}, visual:'🐶  🐱  🍎', options:[['🐶',{en:'Dog',fil:'Aso'}],['🐱',{en:'Cat',fil:'Pusa'}],['🍎',{en:'Apple',fil:'Mansanas'}]], answer:'🍎', accepted:['apple','mansanas','🍎'] },
+    { prompt:{en:'Two are things for school. Which one is food?',fil:'Dalawa ay gamit sa paaralan. Alin ang pagkain?'}, visual:'✏️  📘  🍌', options:[['✏️',{en:'Pencil',fil:'Lapis'}],['📘',{en:'Book',fil:'Aklat'}],['🍌',{en:'Banana',fil:'Saging'}]], answer:'🍌', accepted:['banana','saging','🍌'] },
+    { prompt:{en:'Two are fruits. Which one is an animal?',fil:'Dalawa ay prutas. Alin ang hayop?'}, visual:'🍊  🍇  🐟', options:[['🍊',{en:'Orange',fil:'Dalandan'}],['🍇',{en:'Grapes',fil:'Ubas'}],['🐟',{en:'Fish',fil:'Isda'}]], answer:'🐟', accepted:['fish','isda','🐟'] }
+  ]},
+  { id: 'sequence', icon: '🪜', category: 'thinkingPuzzles', title: {en:'What happens next?',fil:'Ano ang susunod na mangyayari?'}, description: {en:'Put familiar events in a sensible order.',fil:'Ayusin ang mga pangyayari sa tamang pagkakasunod-sunod.'}, questions: [
+    { prompt:{en:'First you wake up. What do you do next?',fil:'Una, gumising ka. Ano ang susunod mong gagawin?'}, visual:'🛏️  ➜  ?', options:[['🪥',{en:'Brush teeth',fil:'Magsipilyo'}],['🌙',{en:'Go to sleep',fil:'Matulog'}],['🎂',{en:'Eat cake',fil:'Kumain ng keyk'}]], answer:'🪥', accepted:['brush teeth','magsipilyo','🪥'] },
+    { prompt:{en:'You plant a seed. What comes next after watering it?',fil:'Nagtanim ka ng buto. Ano ang maaaring sumunod matapos diligan ito?'}, visual:'🌱  💧  ➜  ?', options:[['🌿',{en:'A small plant grows',fil:'Tutubo ang halaman'}],['🚗',{en:'A car appears',fil:'May lilitaw na kotse'}],['🍦',{en:'Ice cream appears',fil:'May lilitaw na sorbetes'}]], answer:'🌿', accepted:['plant','a small plant grows','tutubo ang halaman','🌿'] },
+    { prompt:{en:'You put on your shoes. What can you do next?',fil:'Isinuot mo ang sapatos. Ano ang maaari mong gawin pagkatapos?'}, visual:'👟  ➜  ?', options:[['🚶',{en:'Walk outside',fil:'Maglakad sa labas'}],['🛁',{en:'Take a bath first',fil:'Maligo muna'}],['🛏️',{en:'Go to bed',fil:'Humiga sa kama'}]], answer:'🚶', accepted:['walk','walk outside','maglakad','🚶'] }
+  ]},
+  { id: 'numberorder', icon: '🔢', category: 'numberPlay', title: {en:'Number neighbour',fil:'Kapitbahay na numero'}, description: {en:'Find the number that comes before or after.',fil:'Hanapin ang numerong nauuna o sumusunod.'}, questions: [
+    { prompt:{en:'What number comes after 4?',fil:'Anong numero ang kasunod ng 4?'}, visual:'3  –  4  –  ?', options:[['5','5'],['6','6'],['3','3']], answer:'5', accepted:['5','five','lima'] },
+    { prompt:{en:'What number comes before 8?',fil:'Anong numero ang nauuna sa 8?'}, visual:'?  –  8  –  9', options:[['6','6'],['7','7'],['9','9']], answer:'7', accepted:['7','seven','pito'] },
+    { prompt:{en:'Count on: 9, 10, ...?',fil:'Magpatuloy sa pagbibilang: 9, 10, ...?'}, visual:'9  –  10  –  ?', options:[['11','11'],['12','12'],['8','8']], answer:'11', accepted:['11','eleven','labing-isa'] }
+  ]},
+  { id: 'moreless', icon: '⚖️', category: 'numberPlay', title: {en:'More or less?',fil:'Mas marami o mas kaunti?'}, description: {en:'Compare groups and find which has more or fewer.',fil:'Ihambing ang mga pangkat at hanapin ang mas marami o mas kaunti.'}, questions: [
+    { prompt:{en:'Which group has MORE eggs?',fil:'Aling pangkat ang MAS MARAMING itlog?'}, visual:'🥚🥚     🥚🥚🥚🥚', optionsByLanguage:{en:[['2','2 eggs'],['4','4 eggs'],['same','Same']],fil:[['2','2 itlog'],['4','4 itlog'],['same','Magkapareho']]}, answer:'4', accepted:['4','four','apat'] },
+    { prompt:{en:'Which group has FEWER stars?',fil:'Aling pangkat ang MAS KAUNTING bituin?'}, visual:'⭐⭐⭐     ⭐', optionsByLanguage:{en:[['3','3 stars'],['1','1 star'],['same','Same']],fil:[['3','3 bituin'],['1','1 bituin'],['same','Magkapareho']]}, answer:'1', accepted:['1','one','isa'] },
+    { prompt:{en:'Are these groups equal?',fil:'Magkapareho ba ang dami ng dalawang pangkat?'}, visual:'🍎🍎🍎     🍎🍎🍎', optionsByLanguage:{en:[['yes','Yes'],['no','No']],fil:[['yes','Oo'],['no','Hindi']]}, answer:'yes', accepted:['yes','oo'] }
+  ]},
+  { id: 'subtraction', icon: '➖', category: 'numberPlay', title: {en:'Take-away trail',fil:'Bawas adventure'}, description: {en:'Take some away and find how many remain.',fil:'Magbawas at alamin kung ilan ang natitira.'}, questions: [
+    { prompt:{en:'Tavi has 5 eggs. He gives away 1. How many are left?',fil:'May 5 itlog si Tavi. Ibinigay niya ang 1. Ilan ang natira?'}, visual:'🥚🥚🥚🥚🥚  −  🥚  =  ?', options:[['3','3'],['4','4'],['5','5']], answer:'4', accepted:['4','four','apat'] },
+    { prompt:{en:'There are 7 apples. 2 are eaten. How many remain?',fil:'May 7 mansanas. Kinain ang 2. Ilan ang natira?'}, visual:'🍎🍎🍎🍎🍎🍎🍎  −  🍎🍎  =  ?', options:[['4','4'],['5','5'],['6','6']], answer:'5', accepted:['5','five','lima'] },
+    { prompt:{en:'There are 6 birds. 3 fly away. How many stay?',fil:'May 6 ibon. Lumipad palayo ang 3. Ilan ang naiwan?'}, visual:'🐦🐦🐦🐦🐦🐦  −  🐦🐦🐦  =  ?', options:[['2','2'],['3','3'],['4','4']], answer:'3', accepted:['3','three','tatlo'] }
+  ]},
+  { id: 'placevalue', icon: '🔟', category: 'numberPlay', title: {en:'Tens and ones',fil:'Sampuan at isahan'}, description: {en:'Build two-digit numbers with tens and ones.',fil:'Bumuo ng dalawang-digit na numero gamit ang sampuan at isahan.'}, questions: [
+    { prompt:{en:'2 tens and 3 ones make which number?',fil:'Anong numero ang mabubuo sa 2 sampuan at 3 isahan?'}, visual:'10 + 10 + 1 + 1 + 1 = ?', options:[['13','13'],['23','23'],['32','32']], answer:'23', accepted:['23','twenty three','dalawampu tatlo'] },
+    { prompt:{en:'1 ten and 5 ones make which number?',fil:'Anong numero ang mabubuo sa 1 sampuan at 5 isahan?'}, visual:'10 + 1 + 1 + 1 + 1 + 1 = ?', options:[['51','51'],['10','10'],['15','15']], answer:'15', accepted:['15','fifteen','labinlima'] },
+    { prompt:{en:'3 tens and 0 ones make which number?',fil:'Anong numero ang mabubuo sa 3 sampuan at 0 isahan?'}, visual:'10 + 10 + 10 = ?', options:[['30','30'],['3','3'],['13','13']], answer:'30', accepted:['30','thirty','tatlumpu'] }
+  ]},
+  { id: 'multiplication', icon: '✖️', category: 'numberPlay', title: {en:'Equal groups',fil:'Magkakapantay na pangkat'}, description: {en:'Count equal groups to discover early multiplication.',fil:'Bilangin ang magkakapantay na pangkat.'}, questions: [
+    { prompt:{en:'2 groups have 3 eggs each. How many eggs altogether?',fil:'May 2 pangkat na tig-3 itlog. Ilang itlog lahat?'}, visual:'🥚🥚🥚   🥚🥚🥚', options:[['5','5'],['6','6'],['7','7']], answer:'6', accepted:['6','six','anim'] },
+    { prompt:{en:'3 groups have 2 stars each. How many stars altogether?',fil:'May 3 pangkat na tig-2 bituin. Ilang bituin lahat?'}, visual:'⭐⭐   ⭐⭐   ⭐⭐', options:[['5','5'],['6','6'],['8','8']], answer:'6', accepted:['6','six','anim'] },
+    { prompt:{en:'4 groups have 2 apples each. How many apples altogether?',fil:'May 4 pangkat na tig-2 mansanas. Ilang mansanas lahat?'}, visual:'🍎🍎   🍎🍎   🍎🍎   🍎🍎', options:[['6','6'],['8','8'],['10','10']], answer:'8', accepted:['8','eight','walo'] }
+  ]}
+
 ];
 
 // Keep the first choice simple: show only the games inside the path a child selected.
 const activityGroups = {
-  read: ['sounds', 'letters', 'syllables', 'vocabulary', 'sentences', 'story'],
-  puzzles: ['picture', 'patterns'],
-  numbers: ['counting', 'math', 'numberpatterns'],
+  read: ['sounds', 'letters', 'vowels', 'syllables', 'cvc', 'ending', 'rhyming', 'vocabulary', 'sightwords', 'sentences', 'story'],
+  puzzles: ['picture', 'shapes', 'oddoneout', 'patterns', 'sequence'],
+  numbers: ['counting', 'numberorder', 'moreless', 'math', 'subtraction', 'placevalue', 'numberpatterns', 'multiplication'],
   talk: ['communication']
 };
 const pathTitles = {
@@ -87,9 +158,9 @@ const pathTitles = {
 // The path rotates across reading, thinking and number skills. A skill advances
 // after two independently completed sessions confirmed by a grown-up.
 const learningLanes = {
-  read: ['sounds', 'letters', 'syllables', 'vocabulary', 'sentences', 'story'],
-  puzzles: ['picture', 'patterns'],
-  numbers: ['counting', 'math', 'numberpatterns']
+  read: ['sounds', 'letters', 'vowels', 'syllables', 'cvc', 'ending', 'rhyming', 'vocabulary', 'sightwords', 'sentences', 'story'],
+  puzzles: ['picture', 'shapes', 'oddoneout', 'patterns', 'sequence'],
+  numbers: ['counting', 'numberorder', 'moreless', 'math', 'subtraction', 'placevalue', 'numberpatterns', 'multiplication']
 };
 const learningLaneOrder = ['read', 'puzzles', 'numbers'];
 const defaultStartingSkills = { read: 'sounds', puzzles: 'picture', numbers: 'counting' };
@@ -182,13 +253,13 @@ function applyAdventureLanguage() {
   setText('.skill-observations > .eyebrow', x.observationEyebrow); setText('.skill-observations h3', x.observationTitle); setText('.skill-observations > p:not(.eyebrow)', x.observationText);
   setText('.video-player-heading .tag', x.videoNow); set('closeVideoBtn', x.videoClose); setText('.video-player-note', x.videoNote);
   const teacherOptions = language === 'fil' ? {
-    teacherReadStart: ['Tunog ng mga titik', 'Unang titik', 'Bumuo ng payak na salita', 'Kahulugan ng salita', 'Maiikling pangungusap'],
-    teacherPuzzleStart: ['Pagtutugma ng larawan', 'Mga pattern'],
-    teacherNumberStart: ['Pagbibilang', 'Payak na pagdaragdag at pagbabawas', 'Mga pattern ng numero']
+    teacherReadStart: ['Tunog ng mga titik', 'Unang titik', 'Mga patinig', 'Pantig', 'Pagdugtong ng tunog', 'Huling tunog', 'Mga salitang magkatugma', 'Kahulugan ng salita', 'Karaniwang salita', 'Maiikling pangungusap', 'Maikling kuwento'],
+    teacherPuzzleStart: ['Pagtutugma ng larawan', 'Mga hugis', 'Alin ang naiiba?', 'Mga pattern', 'Pagkakasunod-sunod'],
+    teacherNumberStart: ['Pagbibilang', 'Bago at pagkatapos na numero', 'Mas marami o mas kaunti', 'Pagdaragdag', 'Pagbabawas', 'Sampuan at isahan', 'Mga pattern ng numero', 'Pantay na pangkat']
   } : {
-    teacherReadStart: ['Letter sounds', 'First letters', 'Build simple words', 'Word meanings', 'Short sentences'],
-    teacherPuzzleStart: ['Picture matching', 'Patterns'],
-    teacherNumberStart: ['Counting', 'Simple addition & subtraction', 'Number patterns']
+    teacherReadStart: ['Letter sounds', 'First letters', 'Vowels', 'Syllables', 'Blend sounds', 'Ending sounds', 'Rhyming words', 'Word meanings', 'Sight words', 'Short sentences', 'Short stories'],
+    teacherPuzzleStart: ['Picture matching', 'Shapes', 'Odd one out', 'Patterns', 'Sequencing'],
+    teacherNumberStart: ['Counting', 'Number order', 'More or less', 'Addition', 'Subtraction', 'Tens and ones', 'Number patterns', 'Equal groups']
   };
   Object.entries(teacherOptions).forEach(([id, labels]) => {
     const select = $(id);
@@ -228,6 +299,119 @@ const $ = (id) => document.getElementById(id);
 const t = (key) => translations[language][key] || translations.en[key] || key;
 const langValue = (value) => typeof value === 'string' ? value : (value?.[language] || value?.en || '');
 
+let showAllActivityCards = false;
+const VOICE_STORAGE_KEY = 'dragonAcademyVoicePrefs';
+let voicePreferences = { style: 'story', selected: { en: '', fil: '' }, cheers: true };
+try {
+  const savedVoice = JSON.parse(localStorage.getItem(VOICE_STORAGE_KEY) || 'null');
+  if (savedVoice && typeof savedVoice === 'object') {
+    voicePreferences = {
+      style: savedVoice.style === 'calm' ? 'calm' : 'story',
+      selected: { en: savedVoice.selected?.en || '', fil: savedVoice.selected?.fil || '' },
+      cheers: savedVoice.cheers !== false
+    };
+  }
+} catch { /* Keep friendly defaults if storage is unavailable. */ }
+let availableSpeechVoices = [];
+
+function saveVoicePreferences() {
+  try { localStorage.setItem(VOICE_STORAGE_KEY, JSON.stringify(voicePreferences)); } catch { /* Voice settings are optional. */ }
+}
+
+function voiceKey(voice) { return `${voice.name}|||${voice.lang}`; }
+function languageVoiceMatch(voice, requestedLanguage) {
+  const lang = String(voice.lang || '').toLowerCase();
+  return requestedLanguage === 'fil' ? (lang.startsWith('fil') || lang.startsWith('tl')) : lang.startsWith('en');
+}
+function preferredSpeechVoice(requestedLanguage) {
+  if (!availableSpeechVoices.length || !('speechSynthesis' in window)) return null;
+  const chosenKey = voicePreferences.selected[requestedLanguage];
+  if (chosenKey) {
+    const chosen = availableSpeechVoices.find(voice => voiceKey(voice) === chosenKey);
+    if (chosen) return chosen;
+  }
+  const score = voice => {
+    const lang = String(voice.lang || '').toLowerCase();
+    const name = String(voice.name || '').toLowerCase();
+    let result = voice.default ? 2 : 0;
+    if (requestedLanguage === 'fil') {
+      if (lang.startsWith('fil') || lang.startsWith('tl')) result += 100;
+      else if (lang === 'en-ph') result += 65;
+      else if (lang.startsWith('en')) result += 10;
+    } else {
+      if (lang === 'en-ph') result += 90;
+      else if (lang.startsWith('en-us')) result += 80;
+      else if (lang.startsWith('en-gb')) result += 70;
+      else if (lang.startsWith('en')) result += 55;
+    }
+    if (/natural|neural|aria|jenny|samantha|zira|google.*female|female/i.test(name)) result += 4;
+    return result;
+  };
+  const candidates = availableSpeechVoices.filter(voice => languageVoiceMatch(voice, requestedLanguage));
+  const pool = candidates.length ? candidates : availableSpeechVoices;
+  return [...pool].sort((a, b) => score(b) - score(a))[0] || null;
+}
+
+function refreshVoiceSelector() {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+    $('voiceAvailabilityNote').textContent = language === 'en'
+      ? 'This browser does not provide speech voices. The games still work without audio.'
+      : 'Walang speech voice ang browser na ito. Gagana pa rin ang mga laro kahit walang audio.';
+    $('testVoiceBtn').disabled = true;
+    return;
+  }
+  availableSpeechVoices = window.speechSynthesis.getVoices();
+  const select = $('voiceSelect');
+  if (!select) return;
+  select.innerHTML = '';
+  const auto = document.createElement('option');
+  auto.value = '';
+  auto.textContent = language === 'en' ? 'Automatic best match' : 'Awtomatikong pagpili';
+  select.appendChild(auto);
+  const preferred = availableSpeechVoices.filter(voice => languageVoiceMatch(voice, language));
+  const list = preferred.length ? preferred : availableSpeechVoices;
+  [...list].sort((a, b) => `${a.lang} ${a.name}`.localeCompare(`${b.lang} ${b.name}`)).forEach(voice => {
+    const option = document.createElement('option');
+    option.value = voiceKey(voice);
+    option.textContent = `${voice.name} (${voice.lang})`;
+    select.appendChild(option);
+  });
+  const saved = voicePreferences.selected[language];
+  select.value = saved && list.some(voice => voiceKey(voice) === saved) ? saved : '';
+  $('voiceStyle').value = voicePreferences.style;
+  $('voiceCheersToggle').checked = voicePreferences.cheers;
+  const hasFilipino = availableSpeechVoices.some(voice => /^(fil|tl)(-|$)/i.test(voice.lang || ''));
+  $('voiceAvailabilityNote').textContent = language === 'en'
+    ? `${availableSpeechVoices.length} device voice(s) found. The storyteller setting uses a gentle pace and a brighter tone. Choose one that sounds clear and comfortable.`
+    : `${hasFilipino ? 'May Filipino voice' : 'Walang nakitang hiwalay na Filipino voice'} sa device. Kung wala, maaaring hindi perpekto ang bigkas; puwede pa ring pumili ng ibang available na boses.`;
+  $('testVoiceBtn').disabled = availableSpeechVoices.length === 0;
+}
+
+function applyVoiceLabels() {
+  const copy = language === 'en' ? {
+    title: 'Choose a friendly voice', text: 'The voice comes from this device. Try the storyteller style, then choose a voice that sounds clear and pleasant to him.',
+    style: 'Voice style', voice: 'Available device voice', test: "🔊 Try Tavi's voice", cheers: 'Let Tavi cheer after correct answers'
+  } : {
+    title: 'Pumili ng magiliw na boses', text: 'Galing sa device ang boses. Subukan ang storyteller style at pumili ng boses na malinaw at komportable para sa kanya.',
+    style: 'Uri ng boses', voice: 'Available na boses sa device', test: '🔊 Pakinggan ang boses ni Tavi', cheers: 'Magbigay ng papuri si Tavi kapag tama ang sagot'
+  };
+  $('voiceSettingsTitle').textContent = copy.title;
+  $('voiceSettingsText').textContent = copy.text;
+  $('voiceStyleLabel').childNodes[0].textContent = copy.style + ' ';
+  $('voiceSelectLabel').childNodes[0].textContent = copy.voice + ' ';
+  $('voiceStyle').options[0].textContent = language === 'en' ? 'Friendly storyteller' : 'Masiglang tagapagkuwento';
+  $('voiceStyle').options[1].textContent = language === 'en' ? 'Calm and clear' : 'Kalmado at malinaw';
+  $('testVoiceBtn').textContent = copy.test;
+  $('voiceCheersLabel').textContent = copy.cheers;
+}
+
+function testTaviVoice() {
+  const sample = language === 'en'
+    ? "Hi, dragon rider! I'm Tavi. Let's learn a little, one step at a time. You're doing great!"
+    : 'Kumusta, kaibigang dragon! Ako si Tavi. Matuto tayo nang paunti-unti. Mahusay ang ginagawa mo!';
+  speakText(sample, language);
+}
+
 function saveProgress() {
   try { localStorage.setItem('dragonAcademyAccessible', JSON.stringify(state)); } catch { /* Local storage can be unavailable in private browsing. */ }
   updateProgress();
@@ -263,6 +447,8 @@ function applyLanguage() {
   renderActivityCards();
   updateProgress();
   applyAdventureLanguage();
+  applyVoiceLabels();
+  refreshVoiceSelector();
   if (currentActivity) renderQuestion();
 }
 
@@ -273,6 +459,7 @@ function updateCategoryHeader() {
 
 function selectCategory(category) {
   if (!activityGroups[category]) return;
+  showAllActivityCards = false;
   currentCategory = category;
   updateCategoryHeader();
   renderActivityCards();
@@ -290,7 +477,8 @@ function showAllCategories() {
 
 function renderActivityCards() {
   const ids = activityGroups[currentCategory] || activityGroups.read;
-  const visibleActivities = ids.map(id => activities.find(item => item.id === id)).filter(Boolean);
+  const allVisibleActivities = ids.map(id => activities.find(item => item.id === id)).filter(Boolean);
+  const visibleActivities = showAllActivityCards ? allVisibleActivities : allVisibleActivities.slice(0, 3);
   $('activityGrid').innerHTML = visibleActivities.map((activity) => {
     const done = state.done.includes(activity.id);
     const categoryKey = activity.category;
@@ -303,6 +491,15 @@ function renderActivityCards() {
     </article>`;
   }).join('');
   $('activityGrid').querySelectorAll('[data-activity]').forEach(btn => btn.addEventListener('click', () => startActivity(btn.dataset.activity)));
+  const moreButton = $('showMoreGamesBtn');
+  if (allVisibleActivities.length > 3) {
+    moreButton.classList.remove('hidden');
+    moreButton.textContent = language === 'en'
+      ? (showAllActivityCards ? 'Show fewer games ↑' : `Show ${allVisibleActivities.length - 3} more games ↓`)
+      : (showAllActivityCards ? 'Mas kaunting laro ↑' : `Ipakita ang ${allVisibleActivities.length - 3} pang laro ↓`);
+  } else {
+    moreButton.classList.add('hidden');
+  }
 }
 
 function escapeHtml(value) {
@@ -381,7 +578,13 @@ function checkAnswer(value) {
   currentQuestionAttempts += 1;
   const normalized = normalize(value);
   const answerSymbol = question.answerByLanguage?.[language] || question.answer;
-  const valid = [answerSymbol, ...(question.accepted || [])].some(answer => normalize(answer) === normalized);
+  const questionOptions = question.optionsByLanguage?.[language] || question.options || [];
+  const selectedChoice = questionOptions.find(([symbol, label]) =>
+    normalize(symbol) === normalized || normalize(langValue(label)) === normalized
+  );
+  const valid = question.anyAnswer
+    ? Boolean(selectedChoice)
+    : [answerSymbol, ...(question.accepted || [])].some(answer => normalize(answer) === normalized);
   if (!valid) {
     $('feedback').textContent = t('tryAgain');
     $('feedback').className = 'feedback gentle-feedback';
@@ -390,11 +593,20 @@ function checkAnswer(value) {
   answered = true;
   currentCorrect += 1;
   if (currentQuestionAttempts === 1) currentFirstTryCorrect += 1;
-  $('feedback').textContent = t('correct');
+  $('feedback').textContent = question.feedbackByLanguage?.[language] || t('correct');
   $('feedback').className = 'feedback correct-feedback';
+  if (voicePreferences.cheers) {
+    const praise = question.anyAnswer
+      ? (language === 'en' ? ['Thanks for sharing!', 'I am glad you told me!'] : ['Salamat sa pagbabahagi!', 'Mabuti at sinabi mo sa akin!'])
+      : (language === 'en'
+        ? ['You did it, dragon rider!', 'Great thinking!', 'Tavi says, fantastic!', 'Super work!']
+        : ['Nagawa mo, kaibigang dragon!', 'Galing ng iyong pag-iisip!', 'Sabi ni Tavi, napakahusay!', 'Ang galing mo!']);
+    speakText(praise[(currentQuestion + currentQuestionAttempts) % praise.length], language);
+  }
   $('answerGrid').querySelectorAll('button').forEach(btn => {
     btn.disabled = true;
-    if (normalize(btn.dataset.answer) === normalize(answerSymbol)) btn.classList.add('correct-choice');
+    const highlightedAnswer = question.anyAnswer ? selectedChoice?.[0] : answerSymbol;
+    if (normalize(btn.dataset.answer) === normalize(highlightedAnswer)) btn.classList.add('correct-choice');
   });
   $('typedAnswer').disabled = true;
   $('typeAnswerForm').querySelector('button').disabled = true;
@@ -608,10 +820,19 @@ function speakText(text, selectedLanguage = language) {
     return;
   }
   window.speechSynthesis.cancel();
+  if (!availableSpeechVoices.length) availableSpeechVoices = window.speechSynthesis.getVoices();
   const utterance = new SpeechSynthesisUtterance(String(text));
-  utterance.lang = selectedLanguage === 'fil' ? 'fil-PH' : 'en-PH';
-  utterance.rate = 0.78;
-  utterance.pitch = 1;
+  const voice = preferredSpeechVoice(selectedLanguage);
+  if (voice) {
+    utterance.voice = voice;
+    utterance.lang = voice.lang || (selectedLanguage === 'fil' ? 'fil-PH' : 'en-PH');
+  } else {
+    utterance.lang = selectedLanguage === 'fil' ? 'fil-PH' : 'en-PH';
+  }
+  const storyteller = voicePreferences.style !== 'calm';
+  utterance.rate = storyteller ? 0.88 : 0.80;
+  utterance.pitch = storyteller ? 1.16 : 1.0;
+  utterance.volume = 1;
   window.speechSynthesis.speak(utterance);
 }
 function readPrompt() {
@@ -648,6 +869,7 @@ $('startBtn').addEventListener('click', startRecommendedMission);
 $('startRecommended').addEventListener('click', startRecommendedMission);
 document.querySelectorAll('[data-category]').forEach(btn => btn.addEventListener('click', () => selectCategory(btn.dataset.category)));
 $('categoryBackBtn').addEventListener('click', showAllCategories);
+$('showMoreGamesBtn').addEventListener('click', () => { showAllActivityCards = !showAllActivityCards; renderActivityCards(); });
 document.querySelectorAll('[data-scroll]').forEach(btn => btn.addEventListener('click', () => $(btn.dataset.scroll).scrollIntoView({behavior:'smooth'})));
 document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('click', () => { language = btn.dataset.lang; stopVoice(); applyLanguage(); }));
 $('backToActivities').addEventListener('click', () => closePuzzle());
@@ -679,6 +901,14 @@ $('backTrailBtn').addEventListener('click', () => {
   $('paths').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
 $('saveTeacherSettings').addEventListener('click', saveTeacherSettings);
+$('voiceStyle').addEventListener('change', () => { voicePreferences.style = $('voiceStyle').value === 'calm' ? 'calm' : 'story'; saveVoicePreferences(); });
+$('voiceSelect').addEventListener('change', () => { voicePreferences.selected[language] = $('voiceSelect').value; saveVoicePreferences(); });
+$('voiceCheersToggle').addEventListener('change', () => { voicePreferences.cheers = $('voiceCheersToggle').checked; saveVoicePreferences(); });
+$('testVoiceBtn').addEventListener('click', testTaviVoice);
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => { availableSpeechVoices = window.speechSynthesis.getVoices(); refreshVoiceSelector(); };
+  availableSpeechVoices = window.speechSynthesis.getVoices();
+}
 document.querySelectorAll('[data-video-id]').forEach(btn => btn.addEventListener('click', () => {
   const title = language === 'fil' ? (btn.dataset.titleFil || btn.dataset.titleEn) : btn.dataset.titleEn;
   openVideo(btn.dataset.videoId, title);
