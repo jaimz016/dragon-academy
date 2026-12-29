@@ -1,19 +1,48 @@
-# Dragon Academy – Kian & Tavi Edition
+# Dragon Academy – Kian & Tavi Edition (V4)
 
-A bilingual (English/Filipino), offline-friendly learning website for early reading, communication practice, number skills and thinking puzzles. The adventure features two original companions: **Kian**, a young sky-island explorer, and **Tavi**, a friendly turquoise dragon.
+A bilingual (English/Filipino), offline-friendly learning website for reading, communication, number skills and thinking puzzles. The adventure features two original companions: **Kian**, a young sky-island explorer, and **Tavi**, a friendly turquoise dragon.
 
-## What's included
+## What's new in V4
 
-- An original Kian & Tavi illustration bundled locally in `companions.jpg`.
-- English and Filipino interface and learning prompts.
-- **Letter & Sound Explorer** with M, S and B practice. Each round shows a large uppercase/lowercase letter, a sample picture and word, plus separate buttons to hear the approximate letter sound and the example word.
-- Communication choice cards for asking for help, requesting a break and asking someone to repeat; picture understanding, first-letter matching, syllables, counting, patterns, story comprehension, simple addition/subtraction, vocabulary and sentence activities.
-- Ways to respond: tap a picture/answer or type. A grown-up can also accept pointing or spoken answers outside the website. Speaking to the device is not required.
-- Optional browser read-aloud using the device's built-in speech voices. No microphone or speech recording is used.
-- No timers, speed tests or penalty points.
-- Stars and completed activities saved locally in the current browser.
-- PWA/service-worker caching for the website, character image and activities after the first successful online load.
-- Curated external links to learning videos and the official How to Train Your Dragon franchise page for a grown-up-supervised break.
+The child-facing interface has been simplified after reviewing child-focused learning products and their navigation patterns. The home screen now shows only four large choices:
+
+- **Read & Sounds** – letters, phonics, first letters, syllables, vocabulary and short reading.
+- **Puzzles** – picture understanding and visual patterns.
+- **Numbers** – counting, simple number problems and number patterns.
+- **Communication** – choosing messages such as asking for help, requesting a break and asking someone to repeat.
+
+The child sees the games inside a path only after choosing that path. Video links and grown-up information are tucked into separate expandable panels instead of competing with the main learning choices.
+
+Design principles used:
+
+- One obvious next step and a small number of large choices on the home screen.
+- Character-led welcome area with a prominent start action.
+- One question at a time, large answer buttons and clear progress within the activity.
+- Short instructions, optional read-aloud, letter-sound and example-word audio buttons.
+- Type-answer option is tucked away until needed so the main activity stays uncluttered.
+- No timers, speed tests, required speech, microphone access or penalty points.
+
+## Learning activities
+
+- Letter & Sound Explorer with M, S and B practice.
+- First-letter matching and syllable/word building.
+- English–Filipino word meaning matching.
+- Short sentence and story understanding.
+- Picture identification and visual pattern puzzles.
+- Counting, simple addition/subtraction and number patterns.
+- Communication choices: help, break and repeat.
+
+The activities are practice, not an assessment or grade placement. Coordinate the letter sounds, words, number skills and communication targets with the child's SPED teacher.
+
+## Ways to answer and audio
+
+- Tap a picture or answer.
+- Type an answer (under the optional “Want to type your answer?” disclosure).
+- A grown-up can accept pointing or spoken answers outside the website.
+- Tap **Hear the question**, **Hear letter sound**, or **Hear the word** to use the browser's built-in speech voices.
+- The website does not use a microphone or record speech.
+
+Voice availability and pronunciation vary by browser, operating system and installed language pack. The spoken letter cues are approximate; the SPED/reading teacher's preferred sound model should take priority.
 
 ## Run locally
 
@@ -28,24 +57,12 @@ Open `index.html` in a browser to try the page. For offline/PWA testing, serve t
 5. Open the published site once while online so the browser can cache the app files.
 6. On a phone, open the published link and use the browser's **Add to Home Screen** / **Install** option if available.
 
-## Audio notes
-
-The sound buttons use the browser's speech-synthesis feature and the voices installed on the device. Voice availability and pronunciation vary by browser, operating system and language pack. The letter cues (for example, “mmm”, “sss” and “buh”) are approximate spoken guides, not studio-recorded phoneme sounds. A SPED/reading teacher's preferred sound model should take priority. On some devices, speech voices may require an internet connection even when the website itself is cached for offline use.
-
 ## Offline and progress notes
 
-- After the site is opened online and the service worker finishes caching, the core activities and local character art can work offline on that same device.
-- Streaming videos need Wi-Fi. The project does not copy, download, or store third-party videos.
-- Browser speech voices may or may not work offline; this depends on the device's installed voices.
+- After the site is opened online and the service worker finishes caching, core activities and local character art can work offline on that same device.
+- Streaming videos need Wi-Fi. The project does not copy, download or store third-party videos.
+- Browser speech voices may or may not work offline. This depends on the device's installed voices.
 - Stars and completed activities are stored locally in the browser on each device. Progress does not automatically sync between a phone and computer.
-
-## Learning and accessibility notes
-
-- The activity labels are not a grade placement or assessment. Begin with the easiest-looking activity and repeat it as needed.
-- Keep sessions short, allow thinking time, offer choices and breaks, and praise effort.
-- He can answer by tapping, typing, pointing, or telling a grown-up. The site does not require speech and does not request microphone access.
-- Coordinate letter sounds, vocabulary and communication practice with his SPED teacher so the website reinforces the same targets.
-- This is a home-practice companion, not a diagnostic tool or a replacement for SPED instruction.
 
 ## External video links
 
@@ -53,6 +70,8 @@ The sound buttons use the browser's speech-synthesis feature and the voices inst
 - Numberblocks selected number video: https://www.youtube.com/watch?v=6DDbzqYKNh0
 - DepEd TV Kinder–Grade 3 collection: https://sites.google.com/deped.gov.ph/depedtv/kinder-grade-3
 - DreamWorks official How to Train Your Dragon page: https://www.dreamworks.com/how-to-train-your-dragon
+
+A grown-up should choose videos and stay nearby when external video sites are open. Movie clips are not bundled into this website; use authorized sources.
 
 ## Copyright
 

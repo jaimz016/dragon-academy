@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10243b">
-  <meta name="description" content="A calm, bilingual dragon adventure with letter sounds, reading, number and picture puzzles for young learners.">
+  <meta name="theme-color" content="#143a54">
+  <meta name="description" content="A friendly bilingual dragon adventure for reading, thinking, puzzles and communication practice.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="dragon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <title>Dragon Academy</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to activities</a>
+  <a class="skip-link" href="#paths">Skip to learning choices</a>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Dragon Academy home">
       <span class="brand-dragon" aria-hidden="true">🐉</span>
       <span><strong>DRAGON ACADEMY</strong><small>LEARN • PLAY • SOAR</small></span>
     </a>
     <div class="header-tools">
-      <div class="stars-pill" aria-live="polite">⭐ <span id="headerStars">0</span></div>
+      <div class="stars-pill" aria-live="polite"><span aria-hidden="true">⭐</span> <span id="headerStars">0</span></div>
       <div class="language-switch" role="group" aria-label="Choose language">
         <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
         <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false">Filipino</button>
@@ -30,89 +30,116 @@
   <main id="main">
     <section class="hero" id="home" aria-labelledby="heroTitle">
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="welcome">WELCOME TO THE SKY ISLAND!</p>
-        <h1 id="heroTitle" data-i18n="heroTitle">A little learning.<br><em>A big adventure.</em></h1>
-        <p data-i18n="heroText">Explore letter sounds, puzzles, words, numbers and stories with Kian and Tavi.</p>
+        <div class="hello-chip"><span aria-hidden="true">👋</span> <span data-i18n="welcome">HELLO, EXPLORER!</span></div>
+        <h1 id="heroTitle" data-i18n="heroTitle">Ready for a<br><em>dragon adventure?</em></h1>
+        <p class="hero-text" data-i18n="heroText">Kian and Tavi are ready to learn and play with you!</p>
         <div class="hero-actions">
-          <button type="button" class="button primary" id="startBtn" data-i18n="startBtn">Start a puzzle <span aria-hidden="true">➜</span></button>
-          <button type="button" class="button secondary" data-scroll="activities" data-i18n="browseBtn">Choose an activity</button>
+          <button type="button" class="button primary hero-start" id="startBtn" data-i18n="startBtn">▶ Let's start!</button>
+          <button type="button" class="button secondary" data-scroll="paths" data-i18n="browseBtn">Choose a game</button>
         </div>
-        <p class="hero-note" data-i18n="heroNote">You can tap, type, or ask a grown-up to help. Speaking is optional.</p>
+        <p class="hero-note" data-i18n="heroNote">Tap a choice. Take your time. You can ask for help.</p>
       </div>
       <figure class="hero-art">
-        <img class="companions-image" src="companions.jpg" alt="Kian, a young sky island explorer, sitting beside Tavi, his friendly turquoise dragon with purple fins and orange horns.">
-        <figcaption class="companion-caption"><strong>Meet Kian &amp; Tavi!</strong><span>Your thinking and puzzle-solving buddies.</span></figcaption>
+        <img class="companions-image" src="companions.jpg" alt="Kian, a young explorer, beside Tavi, his friendly turquoise dragon with purple fins and orange horns.">
+        <figcaption class="companion-caption"><strong>✨ Kian &amp; Tavi</strong><span data-i18n="companionLine">Your adventure buddies!</span></figcaption>
       </figure>
     </section>
 
-    <section class="progress-row" aria-label="Learning progress">
-      <article class="stat-card"><span class="stat-emoji">⭐</span><div><strong id="statStars">0</strong><span data-i18n="dragonStars">Dragon stars</span></div></article>
-      <article class="stat-card"><span class="stat-emoji">🧩</span><div><strong id="statDone">0</strong><span data-i18n="questsDone">Puzzles completed</span></div></article>
-      <article class="stat-card"><span class="stat-emoji">🐉</span><div><strong id="statLevel">1</strong><span data-i18n="riderLevel">Rider level</span></div></article>
-      <article class="stat-card calm-stat"><span class="stat-emoji">🌿</span><div><strong data-i18n="yourPace">Your pace</strong><span data-i18n="noRush">No timer. Take breaks.</span></div></article>
+    <section class="mini-progress" aria-label="Your progress">
+      <div class="mini-progress-label"><span aria-hidden="true">⭐</span><strong id="statStars">0</strong><span data-i18n="dragonStars">Dragon stars</span></div>
+      <div class="mini-progress-divider" aria-hidden="true"></div>
+      <div class="mini-progress-label"><span aria-hidden="true">🧩</span><strong id="statDone">0</strong><span data-i18n="questsDone">Games completed</span></div>
+      <div class="mini-progress-spacer"></div>
+      <span class="pace-label"><span aria-hidden="true">🌿</span> <span data-i18n="noRush">No rush. Take breaks.</span></span>
+      <span id="statLevel" class="hidden">1</span>
     </section>
 
-    <nav class="main-nav" aria-label="Main menu">
-      <a href="#activities" data-i18n="navActivities">🧩 Activities</a>
-      <a href="#videos" data-i18n="navVideos">▶ Learning videos</a>
-      <a href="#grownups" data-i18n="navGrownups">👨‍👩‍👦 Grown-ups</a>
-    </nav>
-
-    <section class="section-block" id="activities" aria-labelledby="activitiesTitle">
+    <section class="paths-section" id="paths" aria-labelledby="pathsTitle">
       <div class="section-heading">
-        <div><p class="eyebrow" data-i18n="chooseQuest">CHOOSE YOUR QUEST</p><h2 id="activitiesTitle" data-i18n="activitiesTitle">What would you like to try?</h2><p data-i18n="activitiesSub">Pick one. You can change your mind whenever you like.</p></div>
-        <span class="friendly-badge" data-i18n="smallSteps">✨ Small steps count!</span>
+        <div><p class="eyebrow" data-i18n="chooseQuest">PICK ONE ADVENTURE</p><h2 id="pathsTitle" data-i18n="activitiesTitle">What shall we do today?</h2><p data-i18n="activitiesSub">Choose one big button to begin.</p></div>
+        <span class="friendly-badge"><span aria-hidden="true">💛</span> <span data-i18n="smallSteps">Every try is a win!</span></span>
       </div>
-      <div class="activity-grid" id="activityGrid"></div>
+
+      <div class="path-grid" id="categoryPicker">
+        <button type="button" class="path-card path-read" data-category="read">
+          <span class="path-art" aria-hidden="true">🔤</span><span class="path-copy"><strong data-i18n="pathReadTitle">Read &amp; Sounds</strong><small data-i18n="pathReadText">Letters, sounds and words</small></span><span class="path-arrow" aria-hidden="true">➜</span>
+        </button>
+        <button type="button" class="path-card path-puzzles" data-category="puzzles">
+          <span class="path-art" aria-hidden="true">🧩</span><span class="path-copy"><strong data-i18n="pathPuzzleTitle">Puzzles</strong><small data-i18n="pathPuzzleText">Look, think and choose</small></span><span class="path-arrow" aria-hidden="true">➜</span>
+        </button>
+        <button type="button" class="path-card path-numbers" data-category="numbers">
+          <span class="path-art" aria-hidden="true">🔢</span><span class="path-copy"><strong data-i18n="pathNumberTitle">Numbers</strong><small data-i18n="pathNumberText">Count and solve</small></span><span class="path-arrow" aria-hidden="true">➜</span>
+        </button>
+        <button type="button" class="path-card path-talk" data-category="talk">
+          <span class="path-art" aria-hidden="true">💬</span><span class="path-copy"><strong data-i18n="pathTalkTitle">Communication</strong><small data-i18n="pathTalkText">Choose what you need</small></span><span class="path-arrow" aria-hidden="true">➜</span>
+        </button>
+      </div>
+
+      <div class="activity-picker hidden" id="activityPicker">
+        <div class="activity-picker-heading">
+          <button type="button" class="back-button" id="categoryBackBtn">← <span data-i18n="allPaths">All adventures</span></button>
+          <div><h3 id="categoryTitle">Read &amp; Sounds</h3><p id="categorySubtitle" data-i18n="pickGame">Choose a game to play.</p></div>
+        </div>
+        <div class="activity-grid" id="activityGrid"></div>
+      </div>
     </section>
 
     <section id="playArea" class="play-section hidden" aria-labelledby="playTitle">
-      <div class="play-topline"><button class="back-button" id="backToActivities" type="button">← <span data-i18n="backActivities">Activities</span></button><span class="quiet-label" id="roundLabel"></span></div>
+      <div class="play-topline"><button class="back-button" id="backToActivities" type="button">← <span data-i18n="backActivities">Back to games</span></button><span class="quiet-label" id="roundLabel"></span></div>
       <div class="play-card">
-        <div class="play-header"><span class="activity-symbol" id="playIcon">🧩</span><div><p class="eyebrow" id="playCategory">DRAGON PUZZLE</p><h2 id="playTitle">Puzzle time</h2></div></div>
+        <div class="play-header"><span class="activity-symbol" id="playIcon">🧩</span><div><p class="eyebrow" id="playCategory">YOUR GAME</p><h2 id="playTitle">Puzzle time</h2></div></div>
         <div class="round-progress" aria-label="Puzzle progress"><span id="roundProgress"></span></div>
         <p class="question-text" id="questionText"></p>
         <div class="visual-prompt" id="visualPrompt" aria-live="polite"></div>
-        <p class="sound-hint hidden" id="soundHint">The spoken letter sound is an audio guide. Repeat it slowly together if that helps.</p>
+        <p class="sound-hint hidden" id="soundHint">Listen to the sound, then choose.</p>
         <div class="assist-row">
-          <button type="button" class="assist-button" id="readPromptBtn">🔊 <span data-i18n="readIt">Read it to me</span></button>
+          <button type="button" class="assist-button" id="readPromptBtn">🔊 <span data-i18n="readIt">Hear the question</span></button>
           <button type="button" class="assist-button hidden" id="hearLetterSoundBtn">🔤 Hear letter sound</button>
           <button type="button" class="assist-button hidden" id="hearExampleWordBtn">🗣️ Hear the word</button>
-          <button type="button" class="assist-button" id="stopVoiceBtn">⏹ <span data-i18n="stopVoice">Stop voice</span></button>
+          <button type="button" class="assist-button stop-button" id="stopVoiceBtn">⏹ <span data-i18n="stopVoice">Stop sound</span></button>
         </div>
+        <p class="choose-hint" data-i18n="chooseAnswer">Tap the answer that you think is right.</p>
         <div class="answer-grid" id="answerGrid"></div>
-        <form class="type-answer-form" id="typeAnswerForm">
-          <label for="typedAnswer" data-i18n="typeAnswer">Or type your answer</label>
-          <div class="type-row"><input id="typedAnswer" name="typedAnswer" type="text" maxlength="60" autocomplete="off" placeholder="Type here…"><button class="button primary" type="submit" data-i18n="checkAnswer">Check</button></div>
-        </form>
-        <p class="feedback" id="feedback" role="status" aria-live="polite" data-i18n="pickOrType">Choose an answer or type it. There is no rush.</p>
-        <div class="play-actions"><button class="button primary hidden" id="nextPuzzleBtn" type="button" data-i18n="nextPuzzle">Next puzzle →</button><button class="button secondary" id="quitPuzzleBtn" type="button" data-i18n="pauseBtn">Take a break</button></div>
+        <details class="type-answer-details"><summary data-i18n="typeInstead">Want to type your answer?</summary>
+          <form class="type-answer-form" id="typeAnswerForm">
+            <label for="typedAnswer" data-i18n="typeAnswer">Type your answer</label>
+            <div class="type-row"><input id="typedAnswer" name="typedAnswer" type="text" maxlength="60" autocomplete="off" placeholder="Type here…"><button class="button primary" type="submit" data-i18n="checkAnswer">Check</button></div>
+          </form>
+        </details>
+        <p class="feedback" id="feedback" role="status" aria-live="polite" data-i18n="pickOrType">You can take your time.</p>
+        <div class="play-actions"><button class="button primary hidden" id="nextPuzzleBtn" type="button" data-i18n="nextPuzzle">Next game →</button><button class="button secondary break-action" id="quitPuzzleBtn" type="button" data-i18n="pauseBtn">🌿 Take a break</button></div>
       </div>
     </section>
 
-    <section class="section-block videos-section" id="videos" aria-labelledby="videosTitle">
-      <div class="section-heading"><div><p class="eyebrow" data-i18n="watchLearn">WATCH & LEARN</p><h2 id="videosTitle" data-i18n="videoTitle">A little video time</h2><p data-i18n="videoSub">Short, selected learning videos for when Wi-Fi is available.</p></div><span class="video-note">📶 Wi-Fi needed</span></div>
-      <div class="video-grid">
-        <article class="video-card"><div class="video-emoji">🔤</div><span class="tag">ENGLISH • PHONICS</span><h3>Alphablocks: Meet the letters</h3><p data-i18n="alphablocksDesc">Letters and sounds that join together to make words.</p><a href="https://www.youtube.com/watch?v=MBdT_4oRg70" target="_blank" rel="noopener noreferrer" data-i18n="watchSelected">Watch selected video ↗</a></article>
-        <article class="video-card"><div class="video-emoji">🔢</div><span class="tag">MATH • NUMBER SENSE</span><h3>Numberblocks: Counting fun</h3><p data-i18n="numberblocksDesc">See numbers, counting and simple maths in action.</p><a href="https://www.youtube.com/watch?v=6DDbzqYKNh0" target="_blank" rel="noopener noreferrer" data-i18n="watchSelected">Watch selected video ↗</a></article>
-        <article class="video-card"><div class="video-emoji">🇵🇭</div><span class="tag">FILIPINO • DEPED</span><h3>DepEd TV: Kinder–Grade 3</h3><p data-i18n="depedDesc">Filipino and English lessons from the DepEd TV collection.</p><a href="https://sites.google.com/deped.gov.ph/depedtv/kinder-grade-3" target="_blank" rel="noopener noreferrer" data-i18n="openCollection">Open DepEd TV collection ↗</a></article>
-      </div>
-      <p class="device-note" data-i18n="videoSupervision">Video links open external sites. A grown-up should choose the video and stay nearby because those sites may show other recommendations.</p>
-      <div class="offline-note"><span>💾</span><div><strong data-i18n="offlineTitle">What works offline?</strong><p data-i18n="offlineText">After the website loads once, activities and saved progress can work offline on that device. Videos still need Wi-Fi unless the video service provides an official offline option.</p></div></div>
-      <div class="break-card"><div class="break-emoji">🎬</div><div><span class="tag" data-i18n="breakTag">BREAK TIME</span><h3 data-i18n="breakTitle">Dragon movie break</h3><p data-i18n="breakText">Take a short rest with an official How to Train Your Dragon trailer. Ask a grown-up to open it.</p><a href="https://www.dreamworks.com/how-to-train-your-dragon" target="_blank" rel="noopener noreferrer" data-i18n="officialTrailer">Open official movie page ↗</a> <span class="tiny-note" data-i18n="copyrightNote">Movie footage is not copied into this website. A grown-up can choose an authorized trailer or clip.</span></div></div>
-    </section>
+    <details class="extra-panel" id="videosPanel">
+      <summary><span class="extra-icon" aria-hidden="true">▶️</span><span><strong data-i18n="videoPanelTitle">Watch &amp; learn</strong><small data-i18n="videoPanelText">Videos to watch with a grown-up</small></span><span class="summary-arrow" aria-hidden="true">⌄</span></summary>
+      <section class="section-block videos-section" id="videos" aria-labelledby="videosTitle">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="watchLearn">WATCH &amp; LEARN</p><h2 id="videosTitle" data-i18n="videoTitle">A little video time</h2><p data-i18n="videoSub">Short learning videos when Wi-Fi is available.</p></div><span class="video-note">📶 Wi-Fi needed</span></div>
+        <div class="video-grid">
+          <article class="video-card"><div class="video-emoji">🔤</div><span class="tag">ENGLISH • PHONICS</span><h3>Alphablocks: Meet the letters</h3><p data-i18n="alphablocksDesc">Letters and sounds that join together to make words.</p><a href="https://www.youtube.com/watch?v=MBdT_4oRg70" target="_blank" rel="noopener noreferrer" data-i18n="watchSelected">Watch selected video ↗</a></article>
+          <article class="video-card"><div class="video-emoji">🔢</div><span class="tag">MATH • NUMBER SENSE</span><h3>Numberblocks: Counting fun</h3><p data-i18n="numberblocksDesc">See numbers, counting and simple maths in action.</p><a href="https://www.youtube.com/watch?v=6DDbzqYKNh0" target="_blank" rel="noopener noreferrer" data-i18n="watchSelected">Watch selected video ↗</a></article>
+          <article class="video-card"><div class="video-emoji">🇵🇭</div><span class="tag">FILIPINO • DEPED</span><h3>DepEd TV: Kinder–Grade 3</h3><p data-i18n="depedDesc">Filipino and English lessons from the DepEd TV collection.</p><a href="https://sites.google.com/deped.gov.ph/depedtv/kinder-grade-3" target="_blank" rel="noopener noreferrer" data-i18n="openCollection">Open DepEd TV collection ↗</a></article>
+        </div>
+        <p class="device-note" data-i18n="videoSupervision">A grown-up should choose the video and stay nearby.</p>
+        <div class="offline-note"><span>💾</span><div><strong data-i18n="offlineTitle">What works offline?</strong><p data-i18n="offlineText">Activities work offline after the website loads once. Streaming videos need Wi-Fi.</p></div></div>
+        <div class="break-card"><div class="break-emoji">🎬</div><div><span class="tag" data-i18n="breakTag">BREAK TIME</span><h3 data-i18n="breakTitle">Dragon movie break</h3><p data-i18n="breakText">Take a short rest. Ask a grown-up to open the official movie page.</p><a href="https://www.dreamworks.com/how-to-train-your-dragon" target="_blank" rel="noopener noreferrer" data-i18n="officialTrailer">Open official movie page ↗</a> <span class="tiny-note" data-i18n="copyrightNote">Movie footage is not copied into this website.</span></div></div>
+      </section>
+    </details>
 
-    <section class="section-block grownups-section" id="grownups" aria-labelledby="grownupsTitle">
-      <div class="section-heading"><div><p class="eyebrow" data-i18n="grownupCorner">GROWN-UP CORNER</p><h2 id="grownupsTitle" data-i18n="grownupsTitle">A few helpful notes</h2><p data-i18n="grownupsSub">Use this as a practice companion, not a test.</p></div></div>
-      <div class="grownup-grid">
-        <article class="grownup-card"><span>💛</span><h3 data-i18n="gentleTitle">Keep it encouraging</h3><p data-i18n="gentleText">Try one short activity at a time. Praise effort, allow extra thinking time, and stop when he needs a break.</p></article>
-        <article class="grownup-card"><span>🗣️</span><h3 data-i18n="communicationTitle">Many ways to answer</h3><p data-i18n="communicationText">He can tap, type, point, or tell you his answer. The website does not use a microphone or require speech.</p></article>
-        <article class="grownup-card"><span>🤝</span><h3 data-i18n="schoolTitle">Connect with his SPED teacher</h3><p data-i18n="schoolText">Ask which letters, sounds, words, number skills, and communication goals he is practising so home activities can support the same goals.</p></article>
-        <article class="grownup-card"><span>🔒</span><h3 data-i18n="privacyTitle">Private and simple</h3><p data-i18n="privacyText">No account, chat, microphone, or child profile is needed. Progress stays in this browser on this device.</p></article>
-      </div>
-      <div class="progress-card"><div><p class="eyebrow" data-i18n="riderProgress">RIDER PROGRESS</p><h3 id="rewardTitle">New rider</h3><p id="rewardText" data-i18n="rewardIntro">Complete puzzles to earn dragon stars.</p></div><div class="progress-track"><span id="progressBar"></span></div><p id="progressText">0 / 12 stars to the next badge</p><button type="button" class="reset-button" id="resetProgress" data-i18n="resetButton">Reset progress (grown-up)</button></div>
-      <p class="device-note" data-i18n="deviceNote">Note: Each device has its own saved progress. GitHub Pages hosts the website, but it does not automatically sync stars between a phone and computer.</p>
-    </section>
+    <details class="extra-panel grownups-panel" id="grownupsPanel">
+      <summary><span class="extra-icon" aria-hidden="true">🧑‍🏫</span><span><strong data-i18n="grownupPanelTitle">Grown-up corner</strong><small data-i18n="grownupPanelText">Progress and helpful notes</small></span><span class="summary-arrow" aria-hidden="true">⌄</span></summary>
+      <section class="section-block grownups-section" id="grownups" aria-labelledby="grownupsTitle">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="grownupCorner">FOR GROWN-UPS</p><h2 id="grownupsTitle" data-i18n="grownupsTitle">Helpful notes</h2><p data-i18n="grownupsSub">Use this as a practice companion, not a test.</p></div></div>
+        <div class="grownup-grid">
+          <article class="grownup-card"><span>💛</span><h3 data-i18n="gentleTitle">Keep it encouraging</h3><p data-i18n="gentleText">Try one short activity at a time. Praise effort and allow extra thinking time.</p></article>
+          <article class="grownup-card"><span>🗣️</span><h3 data-i18n="communicationTitle">Many ways to answer</h3><p data-i18n="communicationText">He can tap, type, point, or tell you his answer. Speaking is not required.</p></article>
+          <article class="grownup-card"><span>🤝</span><h3 data-i18n="schoolTitle">Connect with his SPED teacher</h3><p data-i18n="schoolText">Ask which letters, sounds, words, number skills, and communication goals he is practising.</p></article>
+          <article class="grownup-card"><span>🔒</span><h3 data-i18n="privacyTitle">Private and simple</h3><p data-i18n="privacyText">No account, chat, microphone, or child profile is needed.</p></article>
+        </div>
+        <div class="progress-card"><div><p class="eyebrow" data-i18n="riderProgress">RIDER PROGRESS</p><h3 id="rewardTitle">New rider</h3><p id="rewardText" data-i18n="rewardIntro">Complete games to earn dragon stars.</p></div><div class="progress-track"><span id="progressBar"></span></div><p id="progressText">0 / 12 stars to the next badge</p><button type="button" class="reset-button" id="resetProgress" data-i18n="resetButton">Reset progress</button></div>
+        <p class="device-note" data-i18n="deviceNote">Progress is saved separately on each device.</p>
+      </section>
+    </details>
   </main>
 
   <footer><span>🐉</span> Dragon Academy <span class="footer-divider">•</span> Kian &amp; Tavi <span class="footer-divider">•</span> <span data-i18n="footerText">Made for curious minds and brave little steps.</span></footer>
